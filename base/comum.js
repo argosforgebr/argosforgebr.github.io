@@ -17,7 +17,7 @@ window.AF = (() => {
     textStyle: { fontFamily: "Instrument Sans", color: cores.suave },
     grid: { left: 8, right: 16, top: 28, bottom: 6, containLabel: true },
     tooltip: { trigger: "axis", backgroundColor: "#0b1222", borderColor: cores.borda, textStyle: { color: "#fff", fontFamily: "Instrument Sans" } },
-    legend: { top: 0, right: 0, textStyle: { color: cores.suave }, itemWidth: 12, itemHeight: 8 },
+    legend: { top: 0, right: 0, itemGap: 14, textStyle: { color: cores.suave, fontFamily: "Instrument Sans" }, itemWidth: 12, itemHeight: 8 },
     animationDuration: 500,
   });
   const eixoCat = (dados, extra = {}) => ({ type: "category", data: dados, axisLine: { lineStyle: { color: cores.borda } }, axisTick: { show: false }, axisLabel: { color: cores.suave }, ...extra });

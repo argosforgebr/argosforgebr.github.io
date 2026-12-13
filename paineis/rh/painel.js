@@ -184,4 +184,6 @@
   }
   fMes.onchange = fArea.onchange = atualizar;
   atualizar();
+  // Redesenha quando as fontes da marca terminam de carregar (evita legenda encavalada).
+  if (document.fonts) document.fonts.ready.then(atualizar);
 })();
