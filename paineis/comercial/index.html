@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Painel Comercial · Argos Forge</title>
+<link rel="stylesheet" href="../../base/tema.css">
+<style>
+  .destaques { display: flex; gap: 18px; flex-wrap: wrap; margin: 2px 0 4px; font-size: 12.5px; color: var(--suave); }
+  .destaques b { font-family: "Tektur"; font-weight: 500; font-size: 17px; color: var(--texto); display: block; }
+  .destaques .ruim b { color: var(--ruim); } .destaques .bom b { color: var(--bom); }
+  .destaques .pc { font-family: "Instrument Sans"; font-weight: 700; font-size: 14px; }
+</style>
+</head>
+<body>
+  <header class="topo">
+    <div class="marca"><span id="simbolo"></span><div class="nome">ARGOS<span>FORGE</span></div></div>
+    <div class="titulo">Painel Comercial<small id="subtitulo"></small></div>
+    <div class="filtros"><label>Mês<select id="f-mes"></select></label></div>
+  </header>
+
+  <section class="kpis" id="kpis"></section>
+
+  <section class="linha l-2">
+    <div class="bloco"><h2>Faturamento × meta</h2><p class="ajuda">R$ por mês, últimos 12 meses · linha = meta · vermelho = abaixo da meta</p><div class="graf" id="g-meta"></div></div>
+    <div class="bloco"><h2>Pontos de atenção</h2><p class="ajuda">Gerados automaticamente a partir das metas</p><ul class="alertas" id="alertas"></ul></div>
+  </section>
+
+  <section class="linha l-2">
+    <div class="bloco"><h2>Dezembro em andamento: vamos bater a meta?</h2><p class="ajuda" id="ajuda-proj"></p>
+      <div class="destaques" id="destaques"></div><div class="graf" id="g-proj" style="height:250px"></div></div>
+    <div class="bloco"><h2>Funil de vendas</h2><p class="ajuda" id="ajuda-funil"></p><div class="graf" id="g-funil" style="height:300px"></div></div>
+  </section>
+
+  <section class="linha l-2">
+    <div class="bloco"><h2>Ranking de vendedores</h2><p class="ajuda">% da meta individual no mês · rótulo = faturamento · tracejado = meta (100%)</p><div class="graf" id="g-rank" style="height:300px"></div></div>
+    <div class="bloco"><h2>Pipeline: negócios em aberto</h2><p class="ajuda" id="ajuda-pipe"></p><div class="graf" id="g-pipe" style="height:300px"></div></div>
+  </section>
+
+  <section class="bloco">
+    <h2>Curva ABC de clientes</h2><p class="ajuda" id="ajuda-abc"></p>
+    <div class="graf" id="g-abc" style="height:320px"></div>
+  </section>
+
+  <footer class="rodape">
+    <span class="selo-ficticio">Dados fictícios · demonstração</span>
+    <span id="atualizado"></span>
+  </footer>
+
+  <script src="../../base/vendor/echarts.min.js"></script>
+  <script src="../../base/comum.js"></script>
+  <script src="dados.js"></script>
+  <script src="painel.js"></script>
+</body>
+</html>
