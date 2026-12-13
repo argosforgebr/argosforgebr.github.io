@@ -1,0 +1,83 @@
+/* Tema Argos Forge — base de todos os painéis. Cores e fontes do kit de marca. */
+@font-face { font-family: "Tektur"; src: url("fontes/Tektur-Medium.ttf"); font-weight: 500; }
+@font-face { font-family: "Tektur"; src: url("fontes/Tektur-Regular.ttf"); font-weight: 400; }
+@font-face { font-family: "Instrument Sans"; src: url("fontes/InstrumentSans-Regular.ttf"); font-weight: 400; }
+@font-face { font-family: "Instrument Sans"; src: url("fontes/InstrumentSans-Bold.ttf"); font-weight: 700; }
+
+:root {
+  --fundo: #070B14; --cartao: #0F1626; --cartao-2: #131c31; --borda: #1d2944;
+  --texto: #FFFFFF; --suave: #9AA8C7; --apagado: #5d6b85;
+  --azul: #1F6BFF; --ciano: #3CC8FF; --lilas: #7B8CFF; --marinho: #2A4A8A;
+  --bom: #22C55E; --ruim: #FF5C7A; --atencao: #FF8A65;
+  --raio: 14px;
+}
+* { box-sizing: border-box; margin: 0; }
+html, body { background: var(--fundo); color: var(--texto); font-family: "Instrument Sans", system-ui, sans-serif; }
+body { padding: 20px 24px 28px; max-width: 1480px; margin: 0 auto; }
+
+/* topo */
+.topo { display: flex; align-items: center; gap: 16px; flex-wrap: wrap; margin-bottom: 18px; }
+.marca { display: flex; align-items: center; gap: 12px; }
+.marca svg { width: 40px; height: 44px; }
+.marca .nome { font-family: "Tektur"; font-weight: 500; font-size: 20px; letter-spacing: 1px; }
+.marca .nome span { color: var(--ciano); }
+.titulo { font-family: "Tektur"; font-weight: 500; font-size: 26px; margin-left: 14px; padding-left: 16px; border-left: 1px solid var(--borda); }
+.titulo small { display: block; font-family: "Instrument Sans"; font-size: 13px; color: var(--suave); font-weight: 400; margin-top: 2px; }
+.filtros { margin-left: auto; display: flex; gap: 10px; flex-wrap: wrap; }
+.filtros label { font-size: 12px; color: var(--suave); display: flex; flex-direction: column; gap: 4px; }
+.filtros select { background: var(--cartao); color: var(--texto); border: 1px solid var(--borda); border-radius: 10px; padding: 8px 12px; font: inherit; font-size: 14px; min-width: 150px; }
+
+/* cartões de KPI */
+.kpis { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 12px; margin-bottom: 14px; }
+@media (max-width: 1350px) { .kpis { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+.kpi { background: var(--cartao); border: 1px solid var(--borda); border-radius: var(--raio); padding: 14px 16px 10px; position: relative; overflow: hidden; }
+.kpi .rotulo { font-size: 13px; color: var(--suave); }
+.kpi .valor { font-family: "Tektur"; font-weight: 500; font-size: 28px; margin: 6px 0 2px; white-space: nowrap; }
+.kpi .valor .pc { font-family: "Instrument Sans"; font-weight: 700; font-size: 22px; margin-left: 1px; }
+.kpi .valor small { font-size: 15px; color: var(--suave); margin-left: 4px; }
+.kpi .comp { font-size: 12px; display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+.kpi .meta { color: var(--apagado); }
+.kpi .mini { height: 34px; margin-top: 6px; }
+.kpi.alerta { border-color: rgba(255, 92, 122, .55); }
+.kpi.alerta::before { content: ""; position: absolute; inset: 0 auto 0 0; width: 4px; background: var(--ruim); }
+.sobe-ruim, .desce-ruim { color: var(--ruim); } .sobe-bom, .desce-bom { color: var(--bom); } .igual { color: var(--suave); }
+
+/* grade de gráficos */
+.linha { display: grid; gap: 12px; margin-bottom: 12px; }
+.l-2 { grid-template-columns: 1.6fr 1fr; }
+.l-3 { grid-template-columns: 1fr 1fr 1fr; }
+.bloco { background: var(--cartao); border: 1px solid var(--borda); border-radius: var(--raio); padding: 14px 16px; min-width: 0; }
+.bloco h2 { font-family: "Tektur"; font-weight: 500; font-size: 15px; letter-spacing: .3px; margin-bottom: 4px; }
+.bloco p.ajuda { font-size: 12px; color: var(--apagado); margin-bottom: 6px; }
+.graf { height: 260px; }
+
+/* alertas */
+.alertas { display: flex; flex-direction: column; gap: 8px; padding: 0; }
+.alertas li { list-style: none; background: var(--cartao-2); border-radius: 10px; padding: 10px 12px; font-size: 13.5px; display: flex; gap: 10px; align-items: flex-start; }
+.alertas li b { color: var(--texto); }
+.alertas li .ic { color: var(--ruim); font-weight: 700; }
+.alertas li.ok .ic { color: var(--bom); }
+
+/* tabela */
+table { width: 100%; border-collapse: collapse; font-size: 13.5px; }
+th, td { padding: 9px 10px; text-align: right; border-bottom: 1px solid var(--borda); white-space: nowrap; }
+th:first-child, td:first-child { text-align: left; }
+th { color: var(--suave); font-weight: 400; font-size: 12px; cursor: pointer; user-select: none; }
+th:hover { color: var(--ciano); }
+td.ruim { color: var(--ruim); }
+tr.total td { font-weight: 700; border-top: 1px solid var(--marinho); }
+.rolagem { overflow-x: auto; }
+
+.rodape { margin-top: 16px; font-size: 12px; color: var(--apagado); display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px; }
+.selo-ficticio { border: 1px solid var(--borda); border-radius: 20px; padding: 3px 10px; }
+
+/* celular */
+@media (max-width: 900px) {
+  body { padding: 14px; }
+  .l-2, .l-3 { grid-template-columns: 1fr; }
+  .titulo { margin-left: 0; padding-left: 0; border-left: 0; width: 100%; }
+  .filtros { margin-left: 0; width: 100%; }
+  .filtros label { flex: 1; } .filtros select { min-width: 0; width: 100%; }
+  .kpis { grid-template-columns: 1fr 1fr; }
+  .kpi .valor { font-size: 24px; }
+}

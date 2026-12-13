@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Painel de RH · Argos Forge</title>
+<link rel="stylesheet" href="../../base/tema.css">
+</head>
+<body>
+  <header class="topo">
+    <div class="marca"><span id="simbolo"></span><div class="nome">ARGOS<span>FORGE</span></div></div>
+    <div class="titulo">Painel de RH<small id="subtitulo">Visão completa da equipe</small></div>
+    <div class="filtros">
+      <label>Mês<select id="f-mes"></select></label>
+      <label>Área<select id="f-area"></select></label>
+    </div>
+  </header>
+
+  <section class="kpis" id="kpis"></section>
+
+  <section class="linha l-2">
+    <div class="bloco"><h2>Rotatividade nos últimos 12 meses</h2><p class="ajuda">% ao mês · linha tracejada = meta</p><div class="graf" id="g-rot"></div></div>
+    <div class="bloco"><h2>Pontos de atenção</h2><p class="ajuda">Gerados automaticamente a partir das metas</p><ul class="alertas" id="alertas"></ul></div>
+  </section>
+
+  <section class="linha l-2">
+    <div class="bloco"><h2>Custo total com pessoal</h2><p class="ajuda">Folha + encargos + benefícios, R$ por mês, últimos 12 meses</p><div class="graf" id="g-custo"></div></div>
+    <div class="bloco"><h2>Composição do custo no mês</h2><p class="ajuda" id="custo-total-mes"></p><div class="graf" id="g-comp"></div></div>
+  </section>
+
+  <section class="linha l-3">
+    <div class="bloco"><h2>Horas extras por área</h2><p class="ajuda">% das horas planejadas no mês · rótulo = custo</p><div class="graf" id="g-he"></div></div>
+    <div class="bloco"><h2>Admissões × desligamentos</h2><p class="ajuda">Pessoas por mês, últimos 12 meses</p><div class="graf" id="g-mov"></div></div>
+    <div class="bloco"><h2>Absenteísmo por área</h2><p class="ajuda">% das horas planejadas perdidas com ausências</p><div class="graf" id="g-abs"></div></div>
+  </section>
+
+  <section class="bloco">
+    <h2>Resumo por área</h2><p class="ajuda">Clique no título de uma coluna para ordenar · vermelho = fora da meta</p>
+    <div class="rolagem"><table id="tabela"></table></div>
+  </section>
+
+  <footer class="rodape">
+    <span class="selo-ficticio">Dados fictícios · demonstração</span>
+    <span id="atualizado"></span>
+  </footer>
+
+  <script src="../../base/vendor/echarts.min.js"></script>
+  <script src="../../base/comum.js"></script>
+  <script src="dados.js"></script>
+  <script src="painel.js"></script>
+</body>
+</html>
