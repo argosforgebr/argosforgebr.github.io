@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Argos Forge · Apresentação</title>
+<link rel="stylesheet" href="../base/tema.css">
+<style>
+  @page { size: A4; margin: 0; }
+  html, body { background: var(--fundo); }
+  body { max-width: none; padding: 0; margin: 0; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .folha { width: 210mm; height: 297mm; padding: 16mm 15mm 12mm; position: relative; overflow: hidden; page-break-after: always; display: flex; flex-direction: column; gap: 7mm;
+    background: radial-gradient(120% 60% at 100% 0%, rgba(31,107,255,.16), transparent 60%), var(--fundo); }
+  .folha:last-child { page-break-after: auto; }
+  .marca { display: flex; align-items: center; gap: 10px; }
+  .marca svg { width: 30px; height: 33px; }
+  .marca .nome { font-family: "Tektur"; font-weight: 500; font-size: 17px; letter-spacing: 1px; }
+  .nome span, h1 b, h2 b { color: var(--ciano); font-weight: 500; }
+  .rotulo { font-family: "Tektur"; font-size: 10.5px; letter-spacing: 3px; color: var(--ciano); }
+  h1 { font-family: "Tektur"; font-weight: 500; font-size: 40px; line-height: 1.12; }
+  h2 { font-family: "Tektur"; font-weight: 500; font-size: 27px; line-height: 1.2; margin-top: 2mm; }
+  p, li { color: var(--suave); font-size: 13.5px; line-height: 1.5; }
+  .forte { color: var(--texto); }
+  .rod { margin-top: auto; display: flex; justify-content: space-between; font-size: 10.5px; color: var(--apagado); border-top: 1px solid var(--borda); padding-top: 4mm; }
+  .caixa { background: var(--cartao); border: 1px solid var(--borda); border-radius: 12px; padding: 5mm; }
+  .grade2 { display: grid; grid-template-columns: 1fr 1fr; gap: 4mm; }
+  .caixa h3 { font-family: "Tektur"; font-weight: 500; font-size: 15.5px; margin-bottom: 2mm; color: var(--texto); }
+  .caixa p { font-size: 12.5px; }
+  .ic { color: var(--ruim); font-size: 15px; display: block; margin-bottom: 2mm; }
+  img.print { width: 100%; border-radius: 10px; border: 1px solid var(--borda); display: block; }
+  /* capa */
+  .capa { justify-content: space-between; }
+  .capa .logo-grande { display: flex; flex-direction: column; align-items: flex-start; gap: 4mm; margin-top: 8mm; }
+  .capa .logo-grande svg { width: 62px; height: 68px; }
+  .capa .logo-grande .nome { font-family: "Tektur"; font-weight: 500; font-size: 30px; letter-spacing: 2px; }
+  .capa .slogan { font-family: "Tektur"; font-size: 11px; letter-spacing: 5px; color: var(--suave); }
+  .capa .sub { font-size: 16px; max-width: 150mm; }
+  .capa img.print { box-shadow: 0 20px 60px rgba(31,107,255,.25); }
+  .selos { display: flex; gap: 2.5mm; flex-wrap: wrap; }
+  .selos span { font-size: 11px; color: var(--ciano); border: 1px solid var(--borda); background: var(--cartao); border-radius: 20px; padding: 1.4mm 3.5mm; }
+  /* painéis */
+  .painel-linha { display: grid; grid-template-columns: 66mm 1fr; gap: 5mm; align-items: center; }
+  .apertada { gap: 5mm; } .apertada .caixa { padding: 4mm 5mm; } .apertada .ic { display: inline; margin: 0 2mm 0 0; font-size: 12px; } .apertada .caixa h3 { display: inline; }
+  .apertada .caixa p { margin-top: 1.5mm; }
+  .lista3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4mm; }
+  .lista3 .caixa h3 { font-size: 14px; } .lista3 .n { font-family: "Tektur"; color: var(--ciano); font-size: 18px; display: block; margin-bottom: 1.5mm; }
+  .painel-linha h3 { font-family: "Tektur"; font-weight: 500; font-size: 16px; }
+  .painel-linha ul { padding-left: 4mm; margin-top: 1.5mm; }
+  .painel-linha li { font-size: 12px; line-height: 1.45; }
+  /* passos */
+  .passos { display: grid; grid-template-columns: 1fr 1fr; gap: 4mm; }
+  .passos .n { font-family: "Tektur"; font-size: 24px; color: var(--ciano); }
+  .prazo { display: inline-block; margin-top: 2.5mm; font-size: 10.5px; color: var(--ciano); border: 1px solid var(--borda); border-radius: 20px; padding: 1mm 3mm; }
+  .sistemas { display: flex; flex-wrap: wrap; gap: 2.5mm; }
+  .sistemas span { font-family: "Tektur"; font-size: 13px; background: var(--cartao); border: 1px solid var(--borda); border-radius: 9px; padding: 2.5mm 4mm; }
+  /* planos */
+  .planos { display: flex; flex-direction: column; gap: 4mm; }
+  .plano { background: var(--cartao); border: 1px solid var(--borda); border-radius: 12px; padding: 5mm 6mm; display: grid; grid-template-columns: 52mm 1fr; gap: 5mm; position: relative; }
+  .plano.destaque { border-color: var(--ciano); box-shadow: 0 0 0 1px var(--ciano); }
+  .plano .selo { position: absolute; top: -3mm; right: 6mm; background: var(--ciano); color: #04121d; font-family: "Tektur"; font-size: 9.5px; letter-spacing: 2px; padding: 1mm 3mm; border-radius: 6px; }
+  .plano h3 { font-family: "Tektur"; font-weight: 500; font-size: 19px; }
+  .plano .para { font-size: 12px; margin-top: 1.5mm; }
+  .plano ul { padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 1.5mm 5mm; }
+  .plano li { list-style: none; font-size: 12px; color: var(--texto); padding-left: 4.5mm; position: relative; line-height: 1.35; }
+  .plano li::before { content: "✓"; position: absolute; left: 0; color: var(--ciano); font-weight: 700; }
+  .consulta { text-align: center; border: 1px dashed var(--marinho); border-radius: 12px; padding: 5mm; }
+  .consulta b { font-family: "Tektur"; font-weight: 500; font-size: 17px; color: var(--texto); display: block; margin-bottom: 1.5mm; }
+  /* fundador e contato */
+  .fundador { display: grid; grid-template-columns: 42mm 1fr; gap: 6mm; align-items: center; }
+  .fundador img { width: 42mm; height: 42mm; border-radius: 50%; object-fit: cover; border: 3px solid var(--ciano); box-shadow: 0 0 0 6px rgba(60,200,255,.12); }
+  .fundador h3 { font-family: "Tektur"; font-weight: 500; font-size: 24px; color: var(--texto); }
+  .numeros { display: grid; grid-template-columns: repeat(4, 1fr); gap: 3mm; }
+  .numeros div { background: var(--cartao); border: 1px solid var(--borda); border-radius: 10px; padding: 3.5mm; font-size: 11px; color: var(--suave); line-height: 1.35; }
+  .numeros b { display: block; font-family: "Tektur"; font-weight: 500; font-size: 15px; color: var(--texto); margin-bottom: 1mm; }
+  .contato { background: linear-gradient(135deg, #0F1A33, #0B1222); border: 1px solid var(--marinho); border-radius: 16px; padding: 8mm; text-align: center; }
+  .contato h2 { font-size: 25px; }
+  .contato .linhas { display: grid; grid-template-columns: repeat(2, 1fr); gap: 4mm; margin-top: 6mm; text-align: left; }
+  .contato .linhas a { text-decoration: none; background: var(--cartao); border: 1px solid var(--borda); border-radius: 10px; padding: 4mm; display: block; }
+  .contato .linhas small { display: block; font-size: 10px; letter-spacing: 2px; color: var(--ciano); font-family: "Tektur"; margin-bottom: 1mm; }
+  .contato .linhas span { font-size: 13px; color: var(--texto); }
+  .contato .linhas a.zap { border-color: var(--bom); }
+</style>
+</head>
+<body>
+
+<!-- 1. capa -->
+<section class="folha capa">
+  <div class="logo-grande"><span class="simb"></span><div class="nome">ARGOS<span>FORGE</span></div><div class="slogan">INTELIGÊNCIA EM PAINÉIS</div></div>
+  <div>
+    <h1>Seus números de <b>RH</b>, <b>financeiro</b> e <b>comercial</b> numa tela só.</h1>
+    <p class="sub" style="margin-top:5mm">Painéis de gestão ligados ao sistema da sua empresa, que abrem no computador e no celular e apontam sozinhos o que saiu da meta. Um projeto que levaria meses fica pronto em <span class="forte">semanas</span>.</p>
+    <div class="selos" style="margin-top:5mm"><span>Pronto em semanas</span><span>No celular</span><span>Alertas automáticos</span><span>Dados protegidos (LGPD)</span></div>
+  </div>
+  <img class="print" src="../base/img/previa_comercial.jpg" alt="">
+  <div class="rod"><span>argosforgebr.github.io</span><span>@argosforgebr</span></div>
+</section>
+
+<!-- 2. dor e solução -->
+<section class="folha apertada">
+  <div class="marca"><span class="simb"></span><div class="nome">ARGOS<span>FORGE</span></div></div>
+  <div><div class="rotulo">ISSO ACONTECE NA SUA EMPRESA?</div><h2>Decidir sem ver os números <b>custa caro</b>.</h2></div>
+  <div class="grade2">
+    <div class="caixa"><span class="ic">▲</span><h3>O relatório leva dias</h3><p>Quando o número chega à diretoria, o mês já passou e não dá mais para corrigir o rumo.</p></div>
+    <div class="caixa"><span class="ic">▲</span><h3>Cada planilha diz uma coisa</h3><p>RH, financeiro e comercial chegam à reunião com números diferentes para a mesma pergunta.</p></div>
+    <div class="caixa"><span class="ic">▲</span><h3>O problema aparece tarde</h3><p>Hora extra estourada, cliente atrasando, meta escapando: você descobre no fechamento.</p></div>
+    <div class="caixa"><span class="ic">▲</span><h3>Tudo depende de uma pessoa</h3><p>Se quem monta o relatório sai de férias, a empresa fica sem enxergar os próprios números.</p></div>
+  </div>
+  <div><div class="rotulo">A SOLUÇÃO</div><h2>Um painel por área, <b>sempre atualizado</b>.</h2></div>
+  <div class="painel-linha"><img class="print" src="../base/img/previa_rh.jpg" alt=""><div><h3>RH</h3><ul><li>Quadro, rotatividade e absenteísmo</li><li>Horas extras e custo total com pessoal</li><li>Alertas por área</li></ul></div></div>
+  <div class="painel-linha"><img class="print" src="../base/img/previa_financeiro.jpg" alt=""><div><h3>Financeiro</h3><ul><li>Receita, lucro e margem</li><li>Fluxo de caixa projetado e contas da semana</li><li>Inadimplência, orçado × realizado e DRE</li></ul></div></div>
+  <div class="painel-linha"><img class="print" src="../base/img/previa_comercial.jpg" alt=""><div><h3>Comercial</h3><ul><li>Meta com projeção do mês</li><li>Funil, pipeline e ranking de vendedores</li><li>Curva ABC e concentração de clientes</li></ul></div></div>
+  <div class="rod"><span>Demonstrações com dados fictícios: argosforgebr.github.io</span><span>2</span></div>
+</section>
+
+<!-- 3. como funciona -->
+<section class="folha">
+  <div class="marca"><span class="simb"></span><div class="nome">ARGOS<span>FORGE</span></div></div>
+  <div><div class="rotulo">COMO FUNCIONA</div><h2>Do diagnóstico ao painel no ar, <b>em semanas</b>.</h2>
+    <p style="margin-top:2mm">Você acompanha cada etapa e aprova antes de seguir. Sem trocar de sistema e sem instalar nada no seu computador.</p></div>
+  <div class="passos">
+    <div class="caixa"><span class="n">01</span><h3>Diagnóstico grátis</h3><p>Uma conversa para entender as perguntas que a sua diretoria precisa responder todo mês.</p><span class="prazo">30 minutos</span></div>
+    <div class="caixa"><span class="n">02</span><h3>Proposta e desenho</h3><p>Você recebe uma proposta sob medida e aprova o desenho do painel com os seus indicadores.</p><span class="prazo">1 semana</span></div>
+    <div class="caixa"><span class="n">03</span><h3>Integração</h3><p>Ligamos o painel ao seu sistema ou às suas planilhas, só com leitura, para os dados chegarem sozinhos.</p><span class="prazo">1 a 3 semanas</span></div>
+    <div class="caixa"><span class="n">04</span><h3>Entrega e acompanhamento</h3><p>Treinamento da equipe, ajustes e suporte. O painel evolui junto com a empresa.</p><span class="prazo">contínuo</span></div>
+  </div>
+  <div><div class="rotulo">INTEGRAÇÕES</div><h2>Funciona com o sistema que você <b>já usa</b>.</h2>
+    <p style="margin-top:2mm">Não é preciso trocar de ERP. O painel lê os dados direto da fonte, sem alterar nada no seu sistema.</p></div>
+  <div class="sistemas"><span>TOTVS RM</span><span>TOTVS Protheus</span><span>Senior</span><span>Sienge</span><span>UAU</span><span>Tron</span><span>Questor</span><span>Excel e planilhas</span></div>
+  <div class="grade2">
+    <div class="caixa"><h3>Seus dados protegidos</h3><p>Conexão só de leitura, acesso individual para cada pessoa e só os dados que o painel precisa, seguindo a LGPD.</p></div>
+    <div class="caixa"><h3>Do seu jeito</h3><p>Sua logo, suas metas e os indicadores que a sua diretoria usa. Os modelos são só o ponto de partida.</p></div>
+  </div>
+  <div class="rod"><span>Argos Forge · Inteligência em painéis</span><span>3</span></div>
+</section>
+
+<!-- 4. planos -->
+<section class="folha">
+  <div class="marca"><span class="simb"></span><div class="nome">ARGOS<span>FORGE</span></div></div>
+  <div><div class="rotulo">PLANOS</div><h2>Um projeto <b>sob medida</b> para cada empresa.</h2>
+    <p style="margin-top:2mm">Cada empresa tem sistemas, áreas e perguntas diferentes. Os planos abaixo são o ponto de partida: a proposta final é montada a partir do diagnóstico.</p></div>
+  <div class="planos">
+    <div class="plano"><div><h3>Essencial</h3><p class="para">Para começar a enxergar uma área.</p></div><ul>
+      <li>1 área: RH, financeiro ou comercial</li><li>Dados de planilhas ou relatórios do sistema</li><li>Atualização semanal</li><li>No computador e no celular</li><li>Suporte pelo WhatsApp</li></ul></div>
+    <div class="plano destaque"><span class="selo">RECOMENDADO</span><div><h3>Profissional</h3><p class="para">Dados chegando sozinhos do seu sistema.</p></div><ul>
+      <li>1 ou 2 áreas</li><li>Integração direta com o seu ERP</li><li>Atualização diária automática</li><li>Alertas do que saiu da meta</li><li>Sua logo e suas metas</li><li>Treinamento da equipe</li></ul></div>
+    <div class="plano"><div><h3>Gestão completa</h3><p class="para">A empresa inteira numa tela só.</p></div><ul>
+      <li>RH, financeiro e comercial</li><li>Integração com o ERP</li><li>Painel da diretoria</li><li>Acessos por cargo</li><li>Atualização automática</li><li>Reunião mensal de análise com especialista</li></ul></div>
+  </div>
+  <div class="consulta"><b>Preço sob consulta</b><p>Proposta personalizada, com valor fechado e sem surpresa, depois do diagnóstico gratuito.</p></div>
+  <div><div class="rotulo">O QUE VOCÊ RECEBE NO DIAGNÓSTICO GRÁTIS</div></div>
+  <div class="lista3">
+    <div class="caixa"><span class="n">1</span><h3>Os indicadores certos</h3><p>A lista do que a sua diretoria deveria acompanhar, área por área.</p></div>
+    <div class="caixa"><span class="n">2</span><h3>Onde estão os dados</h3><p>Uma leitura de onde cada número está hoje: no ERP, em planilhas ou em lugar nenhum.</p></div>
+    <div class="caixa"><span class="n">3</span><h3>Proposta sob medida</h3><p>Escopo, prazo e valor fechados para o seu cenário, sem compromisso.</p></div>
+  </div>
+  <div class="rod"><span>Argos Forge · Inteligência em painéis</span><span>4</span></div>
+</section>
+
+<!-- 5. fundador e contato -->
+<section class="folha">
+  <div class="marca"><span class="simb"></span><div class="nome">ARGOS<span>FORGE</span></div></div>
+  <div class="rotulo">QUEM ESTÁ POR TRÁS</div>
+  <div class="fundador">
+    <img src="../base/img/lucas.jpg" alt="Lucas Dias">
+    <div><h3>Lucas Dias</h3><p style="margin-top:2mm">Contador (UFG) com pós-graduação em Gestão e Liderança de Pessoas. Desde 2012 trabalho dentro de RH, departamento pessoal e controladoria de empresas de grande porte, com equipes de até 6 mil pessoas.</p>
+      <p style="margin-top:2mm">Conheço os sistemas onde ficam os seus números e as perguntas que a diretoria faz todo mês. Por isso os painéis da Argos Forge mostram o que importa para a decisão, e não só gráficos bonitos.</p></div>
+  </div>
+  <div class="numeros">
+    <div><b>Desde 2012</b>em RH, DP e controladoria</div>
+    <div><b>6 mil</b>colaboradores em operação</div>
+    <div><b>Folha mais rápida</b>conferência automática no fechamento</div>
+    <div><b>Economia com dados</b>custos e encargos sob controle</div>
+  </div>
+  <div><div class="rotulo">POR QUE A ARGOS FORGE</div></div>
+  <div class="lista3">
+    <div class="caixa"><h3>Quem é da área</h3><p>Painéis feitos por quem viveu o fechamento de folha, o caixa e a cobrança de metas por dentro.</p></div>
+    <div class="caixa"><h3>Contato direto</h3><p>Você fala com quem constrói o seu painel, sem intermediários e sem fila de chamado.</p></div>
+    <div class="caixa"><h3>Sem amarras</h3><p>Sem trocar de sistema, sem instalar programas e com os seus dados tratados conforme a LGPD.</p></div>
+  </div>
+  <div class="contato">
+    <h2>Vamos ver os números da sua empresa <b>numa tela só</b>?</h2>
+    <p style="margin-top:3mm">Mande uma mensagem e marque um diagnóstico grátis de 30 minutos. Você sai da conversa sabendo quais indicadores acompanhar, mesmo se não fechar com a gente.</p>
+    <div class="linhas">
+      <a href="https://ig.me/m/argosforgebr"><small>INSTAGRAM · MENSAGEM DIRETA</small><span>@argosforgebr</span></a>
+      <a href="https://argosforgebr.github.io/"><small>DEMONSTRAÇÕES</small><span>argosforgebr.github.io</span></a>
+    </div>
+  </div>
+  <div class="rod"><span>Argos Forge · Goiânia, GO · CNPJ 51.015.930/0001-50</span><span>5</span></div>
+</section>
+
+<script src="../base/comum.js"></script>
+<script>document.querySelectorAll(".simb").forEach((e) => (e.innerHTML = AF.simbolo));</script>
+</body>
+</html>

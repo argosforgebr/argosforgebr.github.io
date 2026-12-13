@@ -81,3 +81,9 @@ tr.total td { font-weight: 700; border-top: 1px solid var(--marinho); }
   .kpis { grid-template-columns: 1fr 1fr; }
   .kpi .valor { font-size: 24px; }
 }
+
+/* volta para a página inicial (vitrine) */
+a.marca { text-decoration: none; color: inherit; }
+.voltar { order: 10; margin-left: 10px; align-self: flex-end; font-size: 13.5px; color: var(--ciano); text-decoration: none; border: 1px solid var(--borda); background: var(--cartao); border-radius: 10px; padding: 9px 14px; white-space: nowrap; }
+.voltar:hover { border-color: var(--ciano); }
+@media (max-width: 900px) { .voltar { order: 0; margin-left: auto; align-self: center; } }

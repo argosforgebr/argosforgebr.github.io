@@ -3,76 +3,224 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Argos Forge · Painéis de gestão</title>
-<meta name="description" content="Painéis de gestão de RH, financeiro e comercial. Veja demonstrações com dados fictícios.">
+<title>Argos Forge · Painéis de gestão para RH, financeiro e comercial</title>
+<meta name="description" content="Painéis de gestão ligados ao sistema da sua empresa (TOTVS, Senior, Sienge, UAU, Tron). RH, financeiro e comercial numa tela só, no computador e no celular.">
 <meta property="og:title" content="Argos Forge · Inteligência em painéis">
-<meta property="og:description" content="Seus números numa tela só, prontos em semanas. Veja as demonstrações.">
-<meta property="og:image" content="base/img/previa_rh.jpg">
+<meta property="og:description" content="Seus números de RH, financeiro e comercial numa tela só. Veja as demonstrações.">
+<meta property="og:image" content="https://argosforgebr.github.io/base/img/previa_comercial.jpg">
+<meta property="og:url" content="https://argosforgebr.github.io/">
 <link rel="stylesheet" href="base/tema.css">
 <style>
-  body { max-width: 1180px; }
-  .heroi { text-align: center; padding: 48px 10px 30px; }
-  .heroi svg { width: 84px; height: 92px; }
-  .heroi h1 { font-family: "Tektur"; font-weight: 500; font-size: 52px; margin-top: 14px; letter-spacing: 1px; }
-  .heroi h1 span { color: var(--ciano); }
-  .heroi .slogan { font-family: "Tektur"; color: var(--suave); letter-spacing: 6px; font-size: 14px; margin-top: 6px; }
-  .heroi p.chamada { font-size: 21px; margin: 26px auto 0; max-width: 680px; line-height: 1.45; }
-  .heroi p.chamada b { color: var(--ciano); }
-  .botao { display: inline-block; margin-top: 26px; background: var(--azul); color: #fff; text-decoration: none; font-family: "Tektur"; font-size: 17px; padding: 14px 26px; border-radius: 12px; }
+  body { max-width: none; padding: 0; }
+  a { color: inherit; }
+  /* ---------- primeira tela (layout 3: vitrine central), cabe sem rolar no computador ---------- */
+  .pagina { height: 100vh; max-width: 1600px; margin: 0 auto; padding: 2.4vh 6vw 1.6vh; display: grid; gap: 2vh;
+    grid-template-columns: 1fr; grid-template-rows: auto auto 1fr auto auto; grid-template-areas: "cab" "hero" "pai" "fun" "seta"; }
+  .cab { grid-area: cab; display: flex; align-items: center; gap: 14px; }
+  .cab svg { width: 38px; height: 42px; }
+  .cab .nome { font-family: "Tektur"; font-weight: 500; font-size: 23px; letter-spacing: 1px; }
+  .cab .nome span { color: var(--ciano); }
+  .cab .slogan { font-family: "Tektur"; color: var(--suave); letter-spacing: 4px; font-size: 11px; margin-left: 6px; padding-left: 14px; border-left: 1px solid var(--borda); }
+  .cab nav { margin-left: auto; display: flex; gap: 22px; font-size: 14px; color: var(--suave); }
+  .cab nav a { text-decoration: none; } .cab nav a:hover { color: var(--ciano); }
+  .botao { background: var(--azul); color: #fff; text-decoration: none; font-family: "Tektur"; font-size: 15px; padding: 11px 20px; border-radius: 10px; white-space: nowrap; display: inline-block; }
   .botao:hover { background: #3a80ff; }
-  .grade { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 18px; margin-top: 30px; }
-  .card { background: var(--cartao); border: 1px solid var(--borda); border-radius: 16px; overflow: hidden; text-decoration: none; color: inherit; transition: transform .15s, border-color .15s; }
+  .botao.zap { background: var(--bom); color: #04130a; } .botao.zap:hover { background: #3bd872; }
+  .hero { grid-area: hero; display: flex; flex-direction: column; gap: 1.6vh; align-items: center; text-align: center; }
+  h1 { font-family: "Tektur"; font-weight: 500; font-size: clamp(22px, 3.8vh, 40px); line-height: 1.15; }
+  h1 b, h2 b { color: var(--ciano); font-weight: 500; }
+  .chamada { font-size: clamp(14px, 1.9vh, 18px); color: var(--suave); line-height: 1.5; max-width: 760px; }
+  .chamada b { color: var(--texto); }
+  .selos { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; }
+  .selos span { font-size: 12.5px; color: var(--ciano); border: 1px solid var(--borda); background: var(--cartao); border-radius: 20px; padding: 5px 12px; }
+  .paineis { grid-area: pai; display: flex; gap: 1.4vw; min-height: 0; }
+  .card { flex: 1; min-height: 0; display: grid; grid-template-rows: 1fr auto; background: var(--cartao); border: 1px solid var(--borda); border-radius: 14px; overflow: hidden; text-decoration: none; transition: transform .15s, border-color .15s; }
   .card:hover { transform: translateY(-3px); border-color: var(--ciano); }
-  .card img { width: 100%; display: block; aspect-ratio: 16 / 10; object-fit: cover; object-position: top left; border-bottom: 1px solid var(--borda); }
-  .card .txt { padding: 16px 18px 18px; }
-  .card h2 { font-family: "Tektur"; font-weight: 500; font-size: 20px; }
-  .card p { color: var(--suave); font-size: 14px; margin-top: 6px; line-height: 1.45; }
-  .card .ver { color: var(--ciano); font-size: 14px; margin-top: 10px; display: block; }
-  .card.breve { opacity: .55; pointer-events: none; }
-  .card.breve .vazio { aspect-ratio: 16 / 10; display: grid; place-items: center; color: var(--apagado); font-family: "Tektur"; border-bottom: 1px solid var(--borda); }
-  .vantagens { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; margin: 40px 0 10px; }
-  .vantagens div { background: var(--cartao); border: 1px solid var(--borda); border-radius: 14px; padding: 16px; }
-  .vantagens b { font-family: "Tektur"; font-weight: 500; display: block; margin-bottom: 6px; color: var(--ciano); }
-  .vantagens span { color: var(--suave); font-size: 14px; line-height: 1.45; }
-  @media (max-width: 600px) { .heroi h1 { font-size: 36px; } .heroi p.chamada { font-size: 17px; } }
+  .card img { width: 100%; height: 100%; min-height: 0; object-fit: cover; object-position: top left; border-bottom: 1px solid var(--borda); }
+  .card .txt { padding: 1.4vh 1.2vw; }
+  .card h3 { font-family: "Tektur"; font-weight: 500; font-size: clamp(15px, 2.3vh, 21px); }
+  .card p { display: none; color: var(--suave); font-size: 14px; margin-top: 5px; line-height: 1.4; }
+  .card .ver { color: var(--ciano); font-size: 13.5px; margin-top: 6px; display: block; }
+  .fundador { grid-area: fun; background: var(--cartao); border: 1px solid var(--borda); border-radius: 16px; padding: 1.4vh 1.4vw; display: grid; grid-template-columns: auto 1.3fr 2fr; gap: 1.2vw; align-items: center; }
+  .fundador img { width: 9vh; height: 9vh; min-width: 60px; min-height: 60px; border-radius: 50%; object-fit: cover; border: 3px solid var(--ciano); box-shadow: 0 0 0 5px rgba(60,200,255,.12); }
+  .fundador .quem { font-family: "Tektur"; font-size: 12px; color: var(--ciano); letter-spacing: 2px; }
+  .fundador h2 { font-family: "Tektur"; font-weight: 500; font-size: clamp(17px, 2.4vh, 22px); margin-top: 2px; }
+  .numeros { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; }
+  .numeros div { background: var(--cartao-2); border-radius: 10px; padding: 1vh 10px; font-size: 11.5px; color: var(--suave); line-height: 1.3; }
+  .numeros b { display: block; font-family: "Tektur"; font-weight: 500; font-size: clamp(14px, 2vh, 19px); color: var(--texto); }
+  .seta { grid-area: seta; text-align: center; font-size: 12.5px; color: var(--apagado); text-decoration: none; }
+  .seta:hover { color: var(--ciano); }
+
+  /* ---------- seções abaixo ---------- */
+  .secao { max-width: 1200px; margin: 0 auto; padding: 72px 6vw 8px; }
+  .secao .rotulo-sec { font-family: "Tektur"; font-size: 12px; letter-spacing: 3px; color: var(--ciano); }
+  .secao h2 { font-family: "Tektur"; font-weight: 500; font-size: clamp(24px, 3vw, 34px); margin: 8px 0 10px; line-height: 1.2; }
+  .secao .intro { color: var(--suave); font-size: 17px; line-height: 1.55; max-width: 760px; }
+  .grade { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 14px; margin-top: 26px; }
+  .item { background: var(--cartao); border: 1px solid var(--borda); border-radius: 14px; padding: 20px; }
+  .item h3 { font-family: "Tektur"; font-weight: 500; font-size: 18px; margin-bottom: 8px; }
+  .item p { color: var(--suave); font-size: 14.5px; line-height: 1.5; }
+  .item .ic { font-size: 22px; color: var(--ruim); margin-bottom: 10px; display: block; }
+  .passo .n { font-family: "Tektur"; font-size: 30px; color: var(--ciano); display: block; margin-bottom: 6px; }
+  .passo .prazo { display: inline-block; margin-top: 10px; font-size: 12.5px; color: var(--ciano); border: 1px solid var(--borda); border-radius: 20px; padding: 3px 10px; }
+  .sistemas { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 24px; }
+  .sistemas span { font-family: "Tektur"; font-size: 16px; background: var(--cartao); border: 1px solid var(--borda); border-radius: 12px; padding: 12px 18px; }
+  .sistemas span.outros { font-family: "Instrument Sans"; color: var(--suave); font-size: 14.5px; }
+  .faq { margin-top: 22px; display: flex; flex-direction: column; gap: 10px; }
+  .faq details { background: var(--cartao); border: 1px solid var(--borda); border-radius: 12px; padding: 16px 20px; }
+  .faq summary { cursor: pointer; font-family: "Tektur"; font-size: 16.5px; list-style: none; display: flex; justify-content: space-between; gap: 12px; }
+  .faq summary::after { content: "+"; color: var(--ciano); font-size: 20px; line-height: 1; }
+  .faq details[open] summary::after { content: "−"; }
+  .faq details p { color: var(--suave); font-size: 15px; line-height: 1.55; margin-top: 10px; }
+  .final { margin: 80px auto 0; max-width: 1200px; padding: 0 6vw; }
+  .final .caixa { background: linear-gradient(135deg, #0F1A33, #0B1222); border: 1px solid var(--marinho); border-radius: 20px; padding: 44px 5vw; text-align: center; }
+  .final h2 { font-family: "Tektur"; font-weight: 500; font-size: clamp(24px, 3vw, 34px); }
+  .final p { color: var(--suave); margin: 12px auto 24px; max-width: 620px; font-size: 16.5px; line-height: 1.5; }
+  .final .acoes { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
+  .botao.contorno { background: none; border: 1px solid var(--borda); color: var(--texto); }
+  .rodape-site { max-width: 1200px; margin: 40px auto 0; padding: 22px 6vw 30px; border-top: 1px solid var(--borda); display: flex; justify-content: space-between; flex-wrap: wrap; gap: 10px; font-size: 13px; color: var(--apagado); }
+  .logo-topo { display: flex; align-items: center; gap: 14px; text-decoration: none; }
+  .planos { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-top: 26px; align-items: stretch; }
+  .plano { background: var(--cartao); border: 1px solid var(--borda); border-radius: 16px; padding: 24px 22px; display: flex; flex-direction: column; position: relative; }
+  .plano.destaque { border-color: var(--ciano); box-shadow: 0 0 0 1px var(--ciano), 0 10px 40px rgba(60,200,255,.12); }
+  .plano .selo { position: absolute; top: -11px; left: 22px; background: var(--ciano); color: #04121d; font-family: "Tektur"; font-size: 11px; letter-spacing: 2px; padding: 4px 10px; border-radius: 8px; }
+  .plano h3 { font-family: "Tektur"; font-weight: 500; font-size: 22px; }
+  .plano .para { color: var(--suave); font-size: 14.5px; margin: 6px 0 14px; }
+  .plano ul { padding: 0; display: flex; flex-direction: column; gap: 9px; margin-bottom: 22px; flex: 1; }
+  .plano li { list-style: none; font-size: 14.5px; line-height: 1.4; padding-left: 22px; position: relative; }
+  .plano li::before { content: "✓"; position: absolute; left: 0; color: var(--ciano); font-weight: 700; }
+  .plano .botao { text-align: center; }
+  .nota-preco { margin-top: 16px; text-align: center; color: var(--suave); font-size: 14px; }
+  .zap-flutuante { position: fixed; right: 22px; bottom: 22px; width: 58px; height: 58px; border-radius: 50%; background: var(--bom); display: grid; place-items: center; box-shadow: 0 6px 20px rgba(0,0,0,.45); z-index: 10; }
+  .zap-flutuante svg { width: 30px; height: 30px; fill: #04130a; }
+
+  /* ---------- telas baixas ou estreitas ---------- */
+  @media (max-width: 1000px), (max-height: 600px) {
+    .pagina { height: auto; display: flex; flex-direction: column; padding: 18px 16px; gap: 20px; }
+    .cab { flex-wrap: wrap; } .cab .slogan, .cab nav { display: none; }
+    .paineis { flex-direction: column; } .card { grid-template-rows: none; grid-template-columns: 40% 1fr; min-height: 120px; }
+    .card img { border-bottom: 0; border-right: 1px solid var(--borda); } .card .txt { display: flex; flex-direction: column; justify-content: center; padding: 12px 14px; }
+    .fundador { grid-template-columns: auto 1fr; padding: 14px; } .numeros { grid-column: 1 / -1; grid-template-columns: 1fr 1fr; }
+    .seta { display: none; } .secao { padding-top: 52px; } .planos { grid-template-columns: 1fr; gap: 22px; }
+  }
+  @media (max-width: 520px) {
+    .cab .botao { width: 100%; text-align: center; }
+    .card { grid-template-columns: 1fr; } .card img { height: 150px; border-right: 0; border-bottom: 1px solid var(--borda); }
+  }
 </style>
 </head>
 <body>
-  <section class="heroi">
-    <span id="simbolo"></span>
-    <h1>ARGOS<span>FORGE</span></h1>
-    <div class="slogan">INTELIGÊNCIA EM PAINÉIS</div>
-    <p class="chamada">Seus números de <b>RH</b>, <b>financeiro</b> e <b>comercial</b> numa tela só, atualizados e no celular. Um projeto que levaria meses fica pronto em <b>semanas</b>.</p>
-    <a class="botao" href="https://www.instagram.com/argosforgebr/" target="_blank" rel="noopener">Peça seu diagnóstico grátis</a>
+<div class="pagina" id="topo">
+  <header class="cab">
+    <a class="logo-topo" href="#topo" title="Página inicial"><span id="simbolo"></span><div class="nome">ARGOS<span>FORGE</span></div></a><div class="slogan">INTELIGÊNCIA EM PAINÉIS</div>
+    <nav><a href="#como-funciona">Como funciona</a><a href="#planos">Planos</a><a href="#integracoes">Integrações</a><a href="#perguntas">Perguntas</a></nav>
+    <a class="botao js-contato" href="#" target="_blank" rel="noopener">Pedir diagnóstico grátis</a>
+  </header>
+  <section class="hero">
+    <h1>Seus números de <b>RH</b>, <b>financeiro</b> e <b>comercial</b> numa tela só.</h1>
+    <p class="chamada">Painéis de gestão que abrem no computador e no celular e apontam sozinhos o que saiu da meta. Um projeto que levaria meses fica pronto em <b>semanas</b>.</p>
+    <div class="selos"><span>Pronto em semanas</span><span>No celular</span><span>Alertas automáticos</span><span>Dados protegidos (LGPD)</span></div>
   </section>
-
-  <section class="grade">
-    <a class="card" href="paineis/rh/index.html">
-      <img src="base/img/previa_rh.jpg" alt="Prévia do painel de RH" loading="lazy">
-      <div class="txt"><h2>Painel de RH</h2><p>Quadro, rotatividade, absenteísmo, horas extras e o custo total com pessoal, com alertas automáticos por área.</p><span class="ver">Abrir demonstração →</span></div>
-    </a>
-    <a class="card" href="paineis/financeiro/index.html">
-      <img src="base/img/previa_financeiro.jpg" alt="Prévia do painel Financeiro" loading="lazy">
-      <div class="txt"><h2>Painel Financeiro</h2><p>Receita, lucro e margem, fluxo de caixa projetado, contas da semana, inadimplência, orçado × realizado e DRE.</p><span class="ver">Abrir demonstração →</span></div>
-    </a>
-    <a class="card" href="paineis/comercial/index.html">
-      <img src="base/img/previa_comercial.jpg" alt="Prévia do painel Comercial" loading="lazy">
-      <div class="txt"><h2>Painel Comercial</h2><p>Meta com projeção do mês, funil de vendas, ticket médio, pipeline, ranking de vendedores e curva ABC de clientes.</p><span class="ver">Abrir demonstração →</span></div>
-    </a>
+  <section class="paineis">
+    <a class="card" href="paineis/rh/index.html"><img src="base/img/previa_rh.jpg" alt="Prévia do painel de RH"><div class="txt"><h3>Painel de RH</h3><p>Quadro, rotatividade, absenteísmo, horas extras e custo com pessoal.</p><span class="ver">Abrir demonstração →</span></div></a>
+    <a class="card" href="paineis/financeiro/index.html"><img src="base/img/previa_financeiro.jpg" alt="Prévia do painel Financeiro"><div class="txt"><h3>Painel Financeiro</h3><p>Receita, margem, fluxo de caixa, inadimplência e DRE.</p><span class="ver">Abrir demonstração →</span></div></a>
+    <a class="card" href="paineis/comercial/index.html"><img src="base/img/previa_comercial.jpg" alt="Prévia do painel Comercial"><div class="txt"><h3>Painel Comercial</h3><p>Meta com projeção, funil, pipeline, vendedores e clientes.</p><span class="ver">Abrir demonstração →</span></div></a>
   </section>
-
-  <section class="vantagens">
-    <div><b>Pronto em semanas</b><span>Modelos testados e prontos para adaptar à sua empresa.</span></div>
-    <div><b>No celular</b><span>Abre no navegador do computador ou do celular, sem instalar nada.</span></div>
-    <div><b>Alertas automáticos</b><span>O painel aponta o que saiu da meta, para você agir antes.</span></div>
-    <div><b>Seus dados protegidos</b><span>Acesso só para quem você autorizar, seguindo a LGPD.</span></div>
+  <section class="fundador">
+    <img src="base/img/lucas.jpg" alt="Lucas Dias, fundador da Argos Forge">
+    <div><div class="quem">QUEM ESTÁ POR TRÁS</div><h2>Lucas Dias</h2></div>
+    <div class="numeros">
+      <div><b>Desde 2012</b>em RH, DP e controladoria</div>
+      <div><b>6 mil</b>colaboradores em operação</div>
+      <div><b>Folha mais rápida</b>conferência automática no fechamento</div>
+      <div><b>Economia com dados</b>custos e encargos sob controle</div>
+    </div>
   </section>
+  <a class="seta" href="#dor">Role para ver como funciona ↓</a>
+</div>
 
-  <footer class="rodape">
-    <span class="selo-ficticio">As demonstrações usam dados fictícios</span>
-    <span>@argosforgebr</span>
-  </footer>
-  <script src="base/comum.js"></script>
-  <script>document.getElementById("simbolo").innerHTML = AF.simbolo;</script>
+<section class="secao" id="dor">
+  <div class="rotulo-sec">ISSO ACONTECE NA SUA EMPRESA?</div>
+  <h2>Decidir sem ver os números custa caro.</h2>
+  <p class="intro">A maioria das empresas tem os dados. O problema é que eles estão espalhados no sistema, em planilhas e na cabeça de quem faz o fechamento.</p>
+  <div class="grade">
+    <div class="item"><span class="ic">▲</span><h3>O relatório leva dias</h3><p>Quando o número chega à diretoria, o mês já passou e não dá mais para corrigir o rumo.</p></div>
+    <div class="item"><span class="ic">▲</span><h3>Cada planilha diz uma coisa</h3><p>RH, financeiro e comercial chegam à reunião com números diferentes para a mesma pergunta.</p></div>
+    <div class="item"><span class="ic">▲</span><h3>O problema aparece tarde</h3><p>Hora extra estourada, cliente atrasando, meta escapando: você descobre no fechamento, não na hora.</p></div>
+    <div class="item"><span class="ic">▲</span><h3>Tudo depende de uma pessoa</h3><p>Se quem monta o relatório sai de férias, a empresa fica sem enxergar os próprios números.</p></div>
+  </div>
+</section>
+
+<section class="secao" id="como-funciona">
+  <div class="rotulo-sec">COMO FUNCIONA</div>
+  <h2>Do diagnóstico ao painel no ar, <b>em semanas</b>.</h2>
+  <p class="intro">Você acompanha cada etapa e aprova antes de seguir. Sem trocar de sistema e sem instalar nada no seu computador.</p>
+  <div class="grade">
+    <div class="item passo"><span class="n">01</span><h3>Diagnóstico grátis</h3><p>Uma conversa para entender as perguntas que a sua diretoria precisa responder todo mês.</p><span class="prazo">30 minutos</span></div>
+    <div class="item passo"><span class="n">02</span><h3>Desenho do painel</h3><p>Você vê o painel com os seus indicadores e aprova o desenho antes da integração.</p><span class="prazo">1 semana</span></div>
+    <div class="item passo"><span class="n">03</span><h3>Integração</h3><p>Ligamos o painel ao seu sistema ou às suas planilhas, só com leitura, para os dados chegarem sozinhos.</p><span class="prazo">1 a 3 semanas</span></div>
+    <div class="item passo"><span class="n">04</span><h3>Entrega e acompanhamento</h3><p>Treinamento da equipe, ajustes e suporte. O painel evolui junto com a empresa.</p><span class="prazo">contínuo</span></div>
+  </div>
+</section>
+
+<section class="secao" id="planos">
+  <div class="rotulo-sec">PLANOS</div>
+  <h2>Um projeto <b>sob medida</b> para cada empresa.</h2>
+  <p class="intro">Cada empresa tem sistemas, áreas e perguntas diferentes. Por isso o preço é sob consulta: no diagnóstico grátis entendemos o seu cenário e você recebe uma proposta fechada, sem surpresa.</p>
+  <div class="planos">
+    <div class="plano"><h3>Essencial</h3><p class="para">Para começar a enxergar uma área.</p><ul>
+      <li>1 área: RH, financeiro ou comercial</li><li>Dados a partir de planilhas ou relatórios do sistema</li><li>Atualização semanal</li><li>No computador e no celular</li><li>Suporte pelo WhatsApp</li></ul>
+      <a class="botao contorno js-contato" href="#" target="_blank" rel="noopener">Pedir proposta</a></div>
+    <div class="plano destaque"><span class="selo">RECOMENDADO</span><h3>Profissional</h3><p class="para">Dados chegando sozinhos do seu sistema.</p><ul>
+      <li>1 ou 2 áreas</li><li>Integração direta com o seu ERP</li><li>Atualização diária automática</li><li>Alertas do que saiu da meta</li><li>Sua logo, suas metas e treinamento da equipe</li></ul>
+      <a class="botao js-contato" href="#" target="_blank" rel="noopener">Pedir proposta</a></div>
+    <div class="plano"><h3>Gestão completa</h3><p class="para">A empresa inteira numa tela só.</p><ul>
+      <li>RH, financeiro e comercial</li><li>Integração com o ERP e atualização automática</li><li>Painel da diretoria</li><li>Acessos por cargo: cada um vê o que precisa</li><li>Reunião mensal de análise com especialista</li></ul>
+      <a class="botao contorno js-contato" href="#" target="_blank" rel="noopener">Pedir proposta</a></div>
+  </div>
+  <p class="nota-preco">Preço sob consulta · proposta personalizada após o diagnóstico gratuito</p>
+</section>
+
+<section class="secao" id="integracoes">
+  <div class="rotulo-sec">INTEGRAÇÕES</div>
+  <h2>Funciona com o sistema que você <b>já usa</b>.</h2>
+  <p class="intro">Não é preciso trocar de ERP. O painel lê os dados direto da fonte, sem alterar nada no seu sistema.</p>
+  <div class="sistemas"><span>TOTVS RM</span><span>TOTVS Protheus</span><span>Senior</span><span>Sienge</span><span>UAU</span><span>Tron</span><span>Questor</span><span>Excel e planilhas</span><span class="outros">Usa outro sistema? Consulte.</span></div>
+</section>
+
+<section class="secao" id="perguntas">
+  <div class="rotulo-sec">PERGUNTAS FREQUENTES</div>
+  <h2>O que as empresas costumam perguntar.</h2>
+  <div class="faq">
+    <details><summary>Preciso trocar meu sistema ou comprar alguma licença?</summary><p>Não. O painel se conecta ao sistema que você já usa (ou às suas planilhas) e abre no navegador, no computador ou no celular. Não é preciso instalar nada.</p></details>
+    <details><summary>Meus dados ficam seguros?</summary><p>Sim. A conexão só lê os dados, sem alterar nada no seu sistema. Cada pessoa entra com o próprio acesso e vê só o que você liberar. Tudo é feito seguindo a LGPD, e levamos só os dados que o painel precisa.</p></details>
+    <details><summary>Quanto tempo leva para ficar pronto?</summary><p>Em geral, de 2 a 4 semanas por área (RH, financeiro ou comercial), dependendo do sistema e da qualidade dos dados.</p></details>
+    <details><summary>Quem atualiza os números?</summary><p>Ninguém precisa atualizar à mão. Os dados chegam do seu sistema nos horários combinados, por exemplo toda madrugada ou a cada hora.</p></details>
+    <details><summary>O painel é igual para todo mundo?</summary><p>Não. Os modelos de demonstração são o ponto de partida: o seu painel tem a sua logo, as suas metas e os indicadores que a sua diretoria usa.</p></details>
+    <details><summary>Quanto custa?</summary><p>Depende da complexidade: quantas áreas, quais sistemas e como os dados estão hoje. Depois do diagnóstico grátis você recebe uma proposta sob medida, com valor fechado e sem surpresa.</p></details>
+  </div>
+</section>
+
+<section class="final" id="contato">
+  <div class="caixa">
+    <h2>Vamos ver os números da sua empresa numa tela só?</h2>
+    <p>Mande uma mensagem e marque um diagnóstico grátis de 30 minutos. Você sai da conversa sabendo quais indicadores acompanhar, mesmo se não fechar com a gente.</p>
+    <div class="acoes"><a class="botao js-contato" href="#" target="_blank" rel="noopener">Mandar mensagem</a><a class="botao contorno" href="https://www.instagram.com/argosforgebr/" target="_blank" rel="noopener">Ver o Instagram</a></div>
+  </div>
+</section>
+
+<footer class="rodape-site">
+  <span>Argos Forge · Inteligência em painéis · Goiânia, GO · CNPJ 51.015.930/0001-50</span>
+  <span>As demonstrações usam dados fictícios · @argosforgebr</span>
+</footer>
+
+
+<script src="base/comum.js"></script>
+<script>
+  document.getElementById("simbolo").innerHTML = AF.simbolo;
+  // Canal de contato: mensagem direta no Instagram (o WhatsApp entra quando o número estiver definido).
+  const CONTATO = "https://ig.me/m/argosforgebr";
+  document.querySelectorAll(".js-contato").forEach((a) => (a.href = CONTATO));
+</script>
 </body>
 </html>
