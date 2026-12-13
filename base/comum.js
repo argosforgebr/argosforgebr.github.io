@@ -8,7 +8,7 @@ window.AF = (() => {
     dec: (v, d = 1) => nf(d).format(v),
     pct: (v, d = 1) => nf(d).format(v) + "%",
     reais: (v) => "R$ " + nf(0).format(v),
-    reaisCurto: (v) => v >= 1e6 ? "R$ " + nf(2).format(v / 1e6) + " mi" : v >= 1e3 ? "R$ " + nf(0).format(v / 1e3) + " mil" : "R$ " + nf(0).format(v),
+    reaisCurto: (v) => v < 0 ? "− " + fmt.reaisCurto(-v) : v >= 1e6 ? "R$ " + nf(2).format(v / 1e6) + " mi" : v >= 1e3 ? "R$ " + nf(0).format(v / 1e3) + " mil" : "R$ " + nf(0).format(v),
     mes: (ym) => { const [a, m] = ym.split("-"); return ["jan","fev","mar","abr","mai","jun","jul","ago","set","out","nov","dez"][+m - 1] + "/" + a.slice(2); },
     mesLongo: (ym) => { const [a, m] = ym.split("-"); return ["janeiro","fevereiro","março","abril","maio","junho","julho","agosto","setembro","outubro","novembro","dezembro"][+m - 1] + " de " + a; },
   };

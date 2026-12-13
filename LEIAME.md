@@ -11,7 +11,8 @@ Repositório dos painéis (dashboards) da Argos Forge. Método, indicadores e re
 ## Painéis
 | Painel | Abrir | Indicadores |
 |---|---|---|
+| Financeiro (demonstração, conjunto C) | `paineis/financeiro/index.html` | receita, lucro e margem, saldo e fluxo de caixa projetado (13 semanas), contas da semana, inadimplência por faixa, orçado × realizado, DRE em cascata |
 | RH (demonstração, conjunto C) | `paineis/rh/index.html` (dois cliques) | quadro, rotatividade, absenteísmo, horas extras e custo, custo de pessoal/receita, tempo para contratar, saídas antes de 90 dias |
 
 ## Atualizar os dados de demonstração
-`python dados/gerar_rh.py` (semente fixa: sempre os mesmos números).
+`python dados/gerar_rh.py` e `python dados/gerar_financeiro.py` (semente fixa: sempre os mesmos números). O Financeiro usa a receita e o custo de pessoal do RH: é a mesma empresa fictícia.

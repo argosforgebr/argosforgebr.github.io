@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Painel Financeiro · Argos Forge</title>
+<link rel="stylesheet" href="../../base/tema.css">
+<style>
+  .contas { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+  .contas h3 { font-size: 13px; color: var(--suave); font-weight: 400; margin-bottom: 6px; display: flex; justify-content: space-between; }
+  .contas h3 b { color: var(--texto); font-family: "Tektur"; font-weight: 500; }
+  .contas ul { padding: 0; display: flex; flex-direction: column; gap: 5px; }
+  .contas li { list-style: none; background: var(--cartao-2); border-radius: 8px; padding: 7px 10px; font-size: 12.5px; display: grid; grid-template-columns: 44px 1fr auto; gap: 8px; align-items: center; }
+  .contas li .d { color: var(--apagado); } .contas li .v { font-weight: 700; }
+  .contas .entra .v { color: var(--ciano); } .contas .sai .v { color: var(--lilas); }
+  .contas li.destaque { outline: 1px solid rgba(255, 92, 122, .5); }
+  @media (max-width: 900px) { .contas { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+  <header class="topo">
+    <div class="marca"><span id="simbolo"></span><div class="nome">ARGOS<span>FORGE</span></div></div>
+    <div class="titulo">Painel Financeiro<small id="subtitulo"></small></div>
+    <div class="filtros"><label>Mês<select id="f-mes"></select></label></div>
+  </header>
+
+  <section class="kpis" id="kpis"></section>
+
+  <section class="linha l-2">
+    <div class="bloco"><h2>Receita e lucro líquido</h2><p class="ajuda">R$ por mês, últimos 12 meses · linha = margem líquida</p><div class="graf" id="g-res"></div></div>
+    <div class="bloco"><h2>Pontos de atenção</h2><p class="ajuda">Gerados automaticamente a partir das metas</p><ul class="alertas" id="alertas"></ul></div>
+  </section>
+
+  <section class="linha l-2">
+    <div class="bloco"><h2>Fluxo de caixa projetado</h2><p class="ajuda" id="ajuda-fluxo"></p><div class="graf" id="g-fluxo" style="height:440px"></div></div>
+    <div class="bloco"><h2>Contas desta semana</h2><p class="ajuda" id="ajuda-semana"></p><div class="contas" id="contas"></div></div>
+  </section>
+
+  <section class="linha l-2">
+    <div class="bloco"><h2>DRE do mês</h2><p class="ajuda">Do faturamento ao lucro: para onde vai cada real</p><div class="graf" id="g-dre" style="height:300px"></div></div>
+    <div class="bloco"><h2>Inadimplência por faixa de atraso</h2><p class="ajuda" id="ajuda-inad"></p><div class="graf" id="g-inad" style="height:300px"></div></div>
+  </section>
+
+  <section class="bloco">
+    <h2>Orçado × realizado</h2><p class="ajuda">Por categoria no mês · vermelho = gastou acima do orçado</p>
+    <div class="graf" id="g-orc" style="height:320px"></div>
+  </section>
+
+  <footer class="rodape">
+    <span class="selo-ficticio">Dados fictícios · demonstração</span>
+    <span id="atualizado"></span>
+  </footer>
+
+  <script src="../../base/vendor/echarts.min.js"></script>
+  <script src="../../base/comum.js"></script>
+  <script src="dados.js"></script>
+  <script src="painel.js"></script>
+</body>
+</html>

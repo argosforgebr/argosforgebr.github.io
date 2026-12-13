@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Argos Forge · Painéis de gestão</title>
+<meta name="description" content="Painéis de gestão de RH, financeiro e comercial. Veja demonstrações com dados fictícios.">
+<meta property="og:title" content="Argos Forge · Inteligência em painéis">
+<meta property="og:description" content="Seus números numa tela só, prontos em semanas. Veja as demonstrações.">
+<meta property="og:image" content="base/img/previa_rh.jpg">
+<link rel="stylesheet" href="base/tema.css">
+<style>
+  body { max-width: 1180px; }
+  .heroi { text-align: center; padding: 48px 10px 30px; }
+  .heroi svg { width: 84px; height: 92px; }
+  .heroi h1 { font-family: "Tektur"; font-weight: 500; font-size: 52px; margin-top: 14px; letter-spacing: 1px; }
+  .heroi h1 span { color: var(--ciano); }
+  .heroi .slogan { font-family: "Tektur"; color: var(--suave); letter-spacing: 6px; font-size: 14px; margin-top: 6px; }
+  .heroi p.chamada { font-size: 21px; margin: 26px auto 0; max-width: 680px; line-height: 1.45; }
+  .heroi p.chamada b { color: var(--ciano); }
+  .botao { display: inline-block; margin-top: 26px; background: var(--azul); color: #fff; text-decoration: none; font-family: "Tektur"; font-size: 17px; padding: 14px 26px; border-radius: 12px; }
+  .botao:hover { background: #3a80ff; }
+  .grade { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 18px; margin-top: 30px; }
+  .card { background: var(--cartao); border: 1px solid var(--borda); border-radius: 16px; overflow: hidden; text-decoration: none; color: inherit; transition: transform .15s, border-color .15s; }
+  .card:hover { transform: translateY(-3px); border-color: var(--ciano); }
+  .card img { width: 100%; display: block; aspect-ratio: 16 / 10; object-fit: cover; object-position: top left; border-bottom: 1px solid var(--borda); }
+  .card .txt { padding: 16px 18px 18px; }
+  .card h2 { font-family: "Tektur"; font-weight: 500; font-size: 20px; }
+  .card p { color: var(--suave); font-size: 14px; margin-top: 6px; line-height: 1.45; }
+  .card .ver { color: var(--ciano); font-size: 14px; margin-top: 10px; display: block; }
+  .card.breve { opacity: .55; pointer-events: none; }
+  .card.breve .vazio { aspect-ratio: 16 / 10; display: grid; place-items: center; color: var(--apagado); font-family: "Tektur"; border-bottom: 1px solid var(--borda); }
+  .vantagens { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; margin: 40px 0 10px; }
+  .vantagens div { background: var(--cartao); border: 1px solid var(--borda); border-radius: 14px; padding: 16px; }
+  .vantagens b { font-family: "Tektur"; font-weight: 500; display: block; margin-bottom: 6px; color: var(--ciano); }
+  .vantagens span { color: var(--suave); font-size: 14px; line-height: 1.45; }
+  @media (max-width: 600px) { .heroi h1 { font-size: 36px; } .heroi p.chamada { font-size: 17px; } }
+</style>
+</head>
+<body>
+  <section class="heroi">
+    <span id="simbolo"></span>
+    <h1>ARGOS<span>FORGE</span></h1>
+    <div class="slogan">INTELIGÊNCIA EM PAINÉIS</div>
+    <p class="chamada">Seus números de <b>RH</b>, <b>financeiro</b> e <b>comercial</b> numa tela só, atualizados e no celular. Um projeto que levaria meses fica pronto em <b>semanas</b>.</p>
+    <a class="botao" href="https://www.instagram.com/argosforgebr/" target="_blank" rel="noopener">Peça seu diagnóstico grátis</a>
+  </section>
+
+  <section class="grade">
+    <a class="card" href="paineis/rh/index.html">
+      <img src="base/img/previa_rh.jpg" alt="Prévia do painel de RH" loading="lazy">
+      <div class="txt"><h2>Painel de RH</h2><p>Quadro, rotatividade, absenteísmo, horas extras e o custo total com pessoal, com alertas automáticos por área.</p><span class="ver">Abrir demonstração →</span></div>
+    </a>
+    <a class="card" href="paineis/financeiro/index.html">
+      <img src="base/img/previa_financeiro.jpg" alt="Prévia do painel Financeiro" loading="lazy">
+      <div class="txt"><h2>Painel Financeiro</h2><p>Receita, lucro e margem, fluxo de caixa projetado, contas da semana, inadimplência, orçado × realizado e DRE.</p><span class="ver">Abrir demonstração →</span></div>
+    </a>
+    <div class="card breve">
+      <div class="vazio">EM BREVE</div>
+      <div class="txt"><h2>Painel Comercial</h2><p>Metas, funil de vendas, ticket médio, ranking de vendedores e clientes que mais compram.</p></div>
+    </div>
+  </section>
+
+  <section class="vantagens">
+    <div><b>Pronto em semanas</b><span>Modelos testados e prontos para adaptar à sua empresa.</span></div>
+    <div><b>No celular</b><span>Abre no navegador do computador ou do celular, sem instalar nada.</span></div>
+    <div><b>Alertas automáticos</b><span>O painel aponta o que saiu da meta, para você agir antes.</span></div>
+    <div><b>Seus dados protegidos</b><span>Acesso só para quem você autorizar, seguindo a LGPD.</span></div>
+  </section>
+
+  <footer class="rodape">
+    <span class="selo-ficticio">As demonstrações usam dados fictícios</span>
+    <span>@argosforgebr</span>
+  </footer>
+  <script src="base/comum.js"></script>
+  <script>document.getElementById("simbolo").innerHTML = AF.simbolo;</script>
+</body>
+</html>
