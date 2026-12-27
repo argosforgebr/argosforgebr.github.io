@@ -7,11 +7,13 @@ Histórias de propósito (para o painel ter o que mostrar):
   1. Operações: pico de horas extras em out/nov de 2026.
   2. Comercial: onda de pedidos de demissão de mar a mai de 2026.
   3. Todas as áreas: absenteísmo sobe no inverno (jun/jul).
+  4. Controles do DP: 9 pessoas com férias perto do limite em nov/2026, 4 delas em Operações.
 
 Uso:  python dados/gerar_rh.py   ->  grava paineis/rh/dados.js
 """
 import json
 import random
+from datetime import date, timedelta
 from pathlib import Path
 
 random.seed(2026)
@@ -29,7 +31,8 @@ ENCARGOS = 0.50       # INSS patronal, FGTS, RAT/terceiros e provisões de féri
 BENEFICIOS = 0.30     # vale-refeição/alimentação, plano de saúde, vale-transporte (sobre a folha)
 # custo total = folha x 1,80
 HORAS_MES = 176                        # 8 h x 22 dias úteis
-METAS = {"rotatividade": 2.0, "absenteismo": 3.0, "he_pct": 5.0, "custo_receita": 40.0,
+# Horas extras não têm meta: o painel mostra horas e reais e destaca a alta em relação aos meses anteriores.
+METAS = {"rotatividade": 2.0, "absenteismo": 3.0, "custo_receita": 40.0,
          "tempo_contratar": 30, "saidas_90": 10.0}
 
 
@@ -40,6 +43,66 @@ def meses():
         m += 1
         if m == 13:
             a, m = a + 1, 1
+
+
+# Férias perto do limite no fechamento do último mês, por área: prazo em até 30, 31 a 60 e 61 a 90 dias.
+FERIAS_FINAL = {"Administrativo": (0, 1, 0), "Comercial": (0, 1, 1), "Financeiro": (0, 0, 1),
+                "Operações": (1, 1, 2), "TI": (0, 0, 1), "RH": (0, 0, 0)}
+
+
+def controles_dp(lista, linhas):
+    """Acrescenta em cada linha (mês e área) as contagens dos controles do DP.
+
+    Sorteio próprio, separado do principal: não altera nenhum outro número. São criados eventos fictícios
+    com data de início e fim, e só a CONTAGEM no último dia do mês é gravada (sem nome, tipo ou motivo).
+    """
+    r = random.Random(2026_12)
+    fim_mes = {}
+    for mes in lista:
+        a, m = int(mes[:4]), int(mes[5:])
+        fim_mes[mes] = date(a + m // 12, m % 12 + 1, 1) - timedelta(days=1)
+    ultimo = fim_mes[lista[-1]]
+    por = {(l["mes"], l["area"]): l for l in linhas}
+    for area in AREAS:
+        ferias, afast, estab = [], [], []       # (data-limite, dia em que marcou) · (início, fim) · (início, fim)
+        for mes in lista:
+            l, fim = por[(mes, area)], fim_mes[mes]
+            pessoas, ini = l["quadro_fim"], fim.replace(day=1)
+            dia = lambda: ini + timedelta(days=r.randrange(fim.day))
+            # prazos de férias que terminam neste mês; quase todos marcam antes do limite
+            for _ in range(sum(r.random() < 0.06 for _ in range(pessoas))):
+                limite = dia()
+                ferias.append((limite, limite - timedelta(days=r.choice([15, 40, 50, 70, 80, 100, 120, 150]))))
+            # atestados que passaram de 15 dias: cabem nas horas de ausência do mês (15 dias corridos = cerca de 88 h)
+            novos = min(sum(r.random() < 0.007 for _ in range(pessoas)), int(l["horas_ausencia"] * 0.6 // 88))
+            for _ in range(novos):
+                i = dia()
+                afast.append((i, i + timedelta(days=r.randint(30, 150))))
+            l["atestados_mais_15"] = novos
+            for _ in range(sum(r.random() < 0.004 for _ in range(pessoas))):
+                i = dia()
+                estab.append((i, i + timedelta(days=r.randint(150, 420))))
+        # depois do último fechamento: os prazos sem férias marcadas são os de FERIAS_FINAL
+        ferias = [(lim, marcou) for lim, marcou in ferias if lim <= ultimo]
+        for (d0, d1), qtd in zip(((1, 30), (31, 60), (61, 90)), FERIAS_FINAL[area]):
+            ferias += [(ultimo + timedelta(days=r.randint(d0, d1)), date.max) for _ in range(qtd)]
+            for _ in range(sum(r.random() < 0.04 for _ in range(por[(lista[-1], area)]["quadro_fim"]))):    # já marcaram
+                ferias.append((ultimo + timedelta(days=r.randint(d0, d1)), ultimo - timedelta(days=r.randint(5, 110))))
+        for n, mes in enumerate(lista):
+            l, ref = por[(mes, area)], fim_mes[mes]
+            faltam = [(lim - ref).days for lim, marcou in ferias if lim > ref and marcou > ref]
+            l["ferias_ate_30"] = sum(d <= 30 for d in faltam)
+            l["ferias_31_60"] = sum(31 <= d <= 60 for d in faltam)
+            l["ferias_61_90"] = sum(61 <= d <= 90 for d in faltam)
+            l["afastados"] = sum(i <= ref < f for i, f in afast)
+            vigentes = [(f - ref).days for i, f in estab if i <= ref < f]
+            l["estabilidades"], l["estabilidades_ate_90"] = len(vigentes), sum(d <= 90 for d in vigentes)
+            # experiência de 90 dias: quem entrou dois meses antes e continua, vence nos próximos 30 dias
+            if n >= 2:
+                saiu = sum(por[(x, area)]["desligados_90_dias"] for x in lista[n - 1:n + 1])
+                l["experiencia_ate_30"] = max(0, por[(lista[n - 2], area)]["admissoes"] - saiu)
+            else:
+                l["experiencia_ate_30"] = None
 
 
 def gerar():
@@ -80,11 +143,13 @@ def gerar():
                 "folha": round(medio * sal, 2),
                 "encargos": round(medio * sal * ENCARGOS, 2),
                 "beneficios": round(medio * sal * BENEFICIOS, 2),
+                # sem as horas extras (custo_he): os painéis somam as duas partes
                 "custo_pessoal": round(medio * sal * (1 + ENCARGOS + BENEFICIOS), 2),
                 "vagas_abertas": max(0, round(random.uniform(0, 2.5) + (2 if area == "TI" else 0))),
                 "dias_para_contratar": round(tempo_base * random.uniform(0.8, 1.25), 1) if adm else None,
             })
             quadro[area] = fim
+    controles_dp(lista, linhas)
     return {"empresa": "Empresa Demonstração (fictícia)", "gerado_por": "dados/gerar_rh.py (semente 2026)",
             "meses": lista, "areas": list(AREAS), "metas": METAS, "receita": receita, "linhas": linhas}
 

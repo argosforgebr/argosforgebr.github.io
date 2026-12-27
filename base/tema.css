@@ -42,6 +42,10 @@ body { padding: 20px 24px 28px; max-width: 1480px; margin: 0 auto; }
 .kpi.alerta::before { content: ""; position: absolute; inset: 0 auto 0 0; width: 4px; background: var(--ruim); }
 .sobe-ruim, .desce-ruim { color: var(--ruim); } .sobe-bom, .desce-bom { color: var(--bom); } .igual { color: var(--suave); }
 
+/* cartões dentro de um bloco (ex.: Controles do DP) */
+.bloco .kpis { grid-template-columns: repeat(4, minmax(0, 1fr)); margin: 10px 0 2px; }
+@media (max-width: 1350px) { .bloco .kpis { grid-template-columns: 1fr 1fr; } }
+
 /* grade de gráficos */
 .linha { display: grid; gap: 12px; margin-bottom: 12px; }
 .l-2 { grid-template-columns: 1.6fr 1fr; }

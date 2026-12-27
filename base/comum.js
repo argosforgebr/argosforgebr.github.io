@@ -21,7 +21,7 @@ window.AF = (() => {
     animationDuration: 500,
   });
   const eixoCat = (dados, extra = {}) => ({ type: "category", data: dados, axisLine: { lineStyle: { color: cores.borda } }, axisTick: { show: false }, axisLabel: { color: cores.suave }, ...extra });
-  const eixoVal = (formatador, extra = {}) => ({ type: "value", splitLine: { lineStyle: { color: "#152036" } }, axisLabel: { color: cores.suave, formatter: formatador }, ...extra });
+  const eixoVal = (formatador, extra = {}) => ({ type: "value", splitLine: { lineStyle: { color: "#152036" } }, axisLabel: { color: cores.suave, formatter: formatador, hideOverlap: true }, ...extra });
   const graficos = [];
   const grafico = (id) => { const g = echarts.init(document.getElementById(id), null, { renderer: "canvas" }); graficos.push(g); return g; };
   window.addEventListener("resize", () => graficos.forEach((g) => g.resize()));

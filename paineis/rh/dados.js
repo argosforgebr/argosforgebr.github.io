@@ -39,7 +39,6 @@ window.DADOS_RH = {
  "metas": {
   "rotatividade": 2.0,
   "absenteismo": 3.0,
-  "he_pct": 5.0,
   "custo_receita": 40.0,
   "tempo_contratar": 30,
   "saidas_90": 10.0
@@ -89,7 +88,15 @@ window.DADOS_RH = {
    "beneficios": 28350.0,
    "custo_pessoal": 170100.0,
    "vagas_abertas": 2,
-   "dias_para_contratar": 25.1
+   "dias_para_contratar": 25.1,
+   "atestados_mais_15": 0,
+   "ferias_ate_30": 0,
+   "ferias_31_60": 0,
+   "ferias_61_90": 2,
+   "afastados": 0,
+   "estabilidades": 0,
+   "estabilidades_ate_90": 0,
+   "experiencia_ate_30": null
   },
   {
    "mes": "2024-12",
@@ -109,7 +116,15 @@ window.DADOS_RH = {
    "beneficios": 59280.0,
    "custo_pessoal": 355680.0,
    "vagas_abertas": 1,
-   "dias_para_contratar": 35.0
+   "dias_para_contratar": 35.0,
+   "atestados_mais_15": 0,
+   "ferias_ate_30": 0,
+   "ferias_31_60": 0,
+   "ferias_61_90": 0,
+   "afastados": 0,
+   "estabilidades": 0,
+   "estabilidades_ate_90": 0,
+   "experiencia_ate_30": null
   },
   {
    "mes": "2024-12",
@@ -129,7 +144,15 @@ window.DADOS_RH = {
    "beneficios": 28800.0,
    "custo_pessoal": 172800.0,
    "vagas_abertas": 1,
-   "dias_para_contratar": 26.7
+   "dias_para_contratar": 26.7,
+   "atestados_mais_15": 0,
+   "ferias_ate_30": 0,
+   "ferias_31_60": 0,
+   "ferias_61_90": 0,
+   "afastados": 0,
+   "estabilidades": 0,
+   "estabilidades_ate_90": 0,
+   "experiencia_ate_30": null
   },
   {
    "mes": "2024-12",
@@ -149,7 +172,15 @@ window.DADOS_RH = {
    "beneficios": 68820.0,
    "custo_pessoal": 412920.0,
    "vagas_abertas": 2,
-   "dias_para_contratar": 20.2
+   "dias_para_contratar": 20.2,
+   "atestados_mais_15": 0,
+   "ferias_ate_30": 0,
+   "ferias_31_60": 2,
+   "ferias_61_90": 3,
+   "afastados": 0,
+   "estabilidades": 0,
+   "estabilidades_ate_90": 0,
+   "experiencia_ate_30": null
   },
   {
    "mes": "2024-12",
@@ -169,7 +200,15 @@ window.DADOS_RH = {
    "beneficios": 45900.0,
    "custo_pessoal": 275400.0,
    "vagas_abertas": 4,
-   "dias_para_contratar": null
+   "dias_para_contratar": null,
+   "atestados_mais_15": 0,
+   "ferias_ate_30": 0,
+   "ferias_31_60": 0,
+   "ferias_61_90": 0,
+   "afastados": 0,
+   "estabilidades": 0,
+   "estabilidades_ate_90": 0,
+   "experiencia_ate_30": null
   },
   {
    "mes": "2024-12",
@@ -189,7 +228,15 @@ window.DADOS_RH = {
    "beneficios": 12000.0,
    "custo_pessoal": 72000.0,
    "vagas_abertas": 1,
-   "dias_para_contratar": 24.0
+   "dias_para_contratar": 24.0,
+   "atestados_mais_15": 0,
+   "ferias_ate_30": 0,
+   "ferias_31_60": 0,
+   "ferias_61_90": 0,
+   "afastados": 0,
+   "estabilidades": 0,
+   "estabilidades_ate_90": 0,
+   "experiencia_ate_30": null
   },
   {
    "mes": "2025-01",
@@ -209,7 +256,15 @@ window.DADOS_RH = {
    "beneficios": 29610.0,
    "custo_pessoal": 177660.0,
    "vagas_abertas": 2,
-   "dias_para_contratar": 24.1
+   "dias_para_contratar": 24.1,
+   "atestados_mais_15": 0,
+   "ferias_ate_30": 0,
+   "ferias_31_60": 2,
+   "ferias_61_90": 1,
+   "afastados": 0,
+   "estabilidades": 0,
+   "estabilidades_ate_90": 0,
+   "experiencia_ate_30": null
   },
   {
    "mes": "2025-01",
@@ -229,7 +284,15 @@ window.DADOS_RH = {
    "beneficios": 59280.0,
    "custo_pessoal": 355680.0,
    "vagas_abertas": 1,
-   "dias_para_contratar": 30.5
+   "dias_para_contratar": 30.5,
+   "atestados_mais_15": 0,
+   "ferias_ate_30": 0,
+   "ferias_31_60": 0,
+   "ferias_61_90": 1,
+   "afastados": 0,
+   "estabilidades": 0,
+   "estabilidades_ate_90": 0,
+   "experiencia_ate_30": null
   },
   {
    "mes": "2025-01",
@@ -249,7 +312,15 @@ window.DADOS_RH = {
    "beneficios": 28800.0,
    "custo_pessoal": 172800.0,
    "vagas_abertas": 1,
-   "dias_para_contratar": null
+   "dias_para_contratar": null,
+   "atestados_mais_15": 0,
+   "ferias_ate_30": 0,
+   "ferias_31_60": 0,
+   "ferias_61_90": 1,
+   "afastados": 0,
+   "estabilidades": 0,
+   "estabilidades_ate_90": 0,
+   "experiencia_ate_30": null
   },
   {
    "mes": "2025-01",
@@ -269,7 +340,15 @@ window.DADOS_RH = {
    "beneficios": 68820.0,
    "custo_pessoal": 412920.0,
    "vagas_abertas": 1,
-   "dias_para_contratar": 25.4
+   "dias_para_contratar": 25.4,
+   "atestados_mais_15": 1,
+   "ferias_ate_30": 0,
+   "ferias_31_60": 3,
+   "ferias_61_90": 1,
+   "afastados": 1,
+   "estabilidades": 0,
+   "estabilidades_ate_90": 0,
+   "experiencia_ate_30": null
   },
   {
    "mes": "2025-01",
@@ -289,7 +368,15 @@ window.DADOS_RH = {
    "beneficios": 47175.0,
    "custo_pessoal": 283050.0,
    "vagas_abertas": 3,
-   "dias_para_contratar": 56.8
+   "dias_para_contratar": 56.8,
+   "atestados_mais_15": 0,
+   "ferias_ate_30": 0,
+   "ferias_31_60": 0,
+   "ferias_61_90": 1,
+   "afastados": 0,
+   "estabilidades": 0,
+   "estabilidades_ate_90": 0,
+   "experiencia_ate_30": null
   },
   {
    "mes": "2025-01",
@@ -309,7 +396,15 @@ window.DADOS_RH = {
    "beneficios": 12750.0,
    "custo_pessoal": 76500.0,
    "vagas_abertas": 1,
-   "dias_para_contratar": 28.1
+   "dias_para_contratar": 28.1,
+   "atestados_mais_15": 0,
+   "ferias_ate_30": 0,
+   "ferias_31_60": 0,
+   "ferias_61_90": 2,
+   "afastados": 0,
+   "estabilidades": 0,
+   "estabilidades_ate_90": 0,
+   "experiencia_ate_30": null
   },
   {
    "mes": "2025-02",
@@ -329,7 +424,15 @@ window.DADOS_RH = {
    "beneficios": 30870.0,
    "custo_pessoal": 185220.0,
    "vagas_abertas": 2,
-   "dias_para_contratar": 29.5
+   "dias_para_contratar": 29.5,
+   "atestados_mais_15": 0,
+   "ferias_ate_30": 0,
+   "ferias_31_60": 0,
+   "ferias_61_90": 1,
+   "afastados": 0,
+   "estabilidades": 0,
+   "estabilidades_ate_90": 0,
+   "experiencia_ate_30": 1
   },
   {
    "mes": "2025-02",
@@ -349,7 +452,15 @@ window.DADOS_RH = {
    "beneficios": 60060.0,
    "custo_pessoal": 360360.0,
    "vagas_abertas": 2,
-   "dias_para_contratar": 25.8
+   "dias_para_contratar": 25.8,
+   "atestados_mais_15": 0,
+   "ferias_ate_30": 0,
+   "ferias_31_60": 1,
+   "ferias_61_90": 0,
+   "afastados": 0,
+   "estabilidades": 0,
+   "estabilidades_ate_90": 0,
+   "experiencia_ate_30": 1
   },
   {
    "mes": "2025-02",
@@ -369,7 +480,15 @@ window.DADOS_RH = {
    "beneficios": 28800.0,
    "custo_pessoal": 172800.0,
    "vagas_abertas": 2,
-   "dias_para_contratar": null
+   "dias_para_contratar": null,
+   "atestados_mais_15": 0,
+   "ferias_ate_30": 0,
+   "ferias_31_60": 1,
+   "ferias_61_90": 0,
+   "afastados": 0,
+   "estabilidades": 0,
+   "estabilidades_ate_90": 0,
+   "experiencia_ate_30": 1
   },
   {
    "mes": "2025-02",
@@ -389,7 +508,15 @@ window.DADOS_RH = {
    "beneficios": 68820.0,
    "custo_pessoal": 412920.0,
    "vagas_abertas": 2,
-   "dias_para_contratar": 17.3
+   "dias_para_contratar": 17.3,
+   "atestados_mais_15": 0,
+   "ferias_ate_30": 1,
+   "ferias_31_60": 1,
+   "ferias_61_90": 2,
+   "afastados": 1,
+   "estabilidades": 0,
+   "estabilidades_ate_90": 0,
+   "experiencia_ate_30": 0
   },
   {
    "mes": "2025-02",
@@ -409,7 +536,15 @@ window.DADOS_RH = {
    "beneficios": 49725.0,
    "custo_pessoal": 298350.0,
    "vagas_abertas": 3,
-   "dias_para_contratar": 39.3
+   "dias_para_contratar": 39.3,
+   "atestados_mais_15": 0,
+   "ferias_ate_30": 0,
+   "ferias_31_60": 0,
+   "ferias_61_90": 1,
+   "afastados": 0,
+   "estabilidades": 0,
+   "estabilidades_ate_90": 0,
+   "experiencia_ate_30": 0
   },
   {
    "mes": "2025-02",
@@ -429,7 +564,15 @@ window.DADOS_RH = {
    "beneficios": 13500.0,
    "custo_pessoal": 81000.0,
    "vagas_abertas": 1,
-   "dias_para_contratar": null
+   "dias_para_contratar": null,
+   "atestados_mais_15": 0,
+   "ferias_ate_30": 0,
+   "ferias_31_60": 1,
+   "ferias_61_90": 0,
+   "afastados": 0,
+   "estabilidades": 0,
+   "estabilidades_ate_90": 0,
+   "experiencia_ate_30": 1
   },
   {
    "mes": "2025-03",
@@ -449,7 +592,15 @@ window.DADOS_RH = {
    "beneficios": 31500.0,
    "custo_pessoal": 189000.0,
    "vagas_abertas": 1,
-   "dias_para_contratar": null
+   "dias_para_contratar": null,
+   "atestados_mais_15": 0,
+   "ferias_ate_30": 1,
+   "ferias_31_60": 0,
+   "ferias_61_90": 1,
+   "afastados": 0,
+   "estabilidades": 0,
+   "estabilidades_ate_90": 0,
+   "experiencia_ate_30": 2
   },
   {
    "mes": "2025-03",
@@ -469,7 +620,15 @@ window.DADOS_RH = {
    "beneficios": 60840.0,
    "custo_pessoal": 365040.0,
    "vagas_abertas": 1,
-   "dias_para_contratar": null
+   "dias_para_contratar": null,
+   "atestados_mais_15": 0,
+   "ferias_ate_30": 0,
+   "ferias_31_60": 0,
+   "ferias_61_90": 0,
+   "afastados": 0,
+   "estabilidades": 0,
+   "estabilidades_ate_90": 0,
+   "experiencia_ate_30": 1
   },
   {
    "mes": "2025-03",
@@ -489,7 +648,15 @@ window.DADOS_RH = {
    "beneficios": 28800.0,
    "custo_pessoal": 172800.0,
    "vagas_abertas": 1,
-   "dias_para_contratar": null
+   "dias_para_contratar": null,
+   "atestados_mais_15": 0,
+   "ferias_ate_30": 0,
+   "ferias_31_60": 0,
+   "ferias_61_90": 0,
+   "afastados": 0,
+   "estabilidades": 0,
+   "estabilidades_ate_90": 0,
+   "experiencia_ate_30": 0
   },
   {
    "mes": "2025-03",
@@ -509,7 +676,15 @@ window.DADOS_RH = {
    "beneficios": 68820.0,
    "custo_pessoal": 412920.0,
    "vagas_abertas": 0,
-   "dias_para_contratar": 24.3
+   "dias_para_contratar": 24.3,
+   "atestados_mais_15": 0,
+   "ferias_ate_30": 0,
+   "ferias_31_60": 3,
+   "ferias_61_90": 4,
+   "afastados": 1,
+   "estabilidades": 0,
+   "estabilidades_ate_90": 0,
+   "experiencia_ate_30": 0
   },
   {
    "mes": "2025-03",
@@ -529,7 +704,15 @@ window.DADOS_RH = {
    "beneficios": 51000.0,
    "custo_pessoal": 306000.0,
    "vagas_abertas": 4,
-   "dias_para_contratar": 54.4
+   "dias_para_contratar": 54.4,
+   "atestados_mais_15": 0,
+   "ferias_ate_30": 0,
+   "ferias_31_60": 1,
+   "ferias_61_90": 1,
+   "afastados": 0,
+   "estabilidades": 0,
+   "estabilidades_ate_90": 0,
+   "experiencia_ate_30": 1
   },
   {
    "mes": "2025-03",
@@ -549,7 +732,15 @@ window.DADOS_RH = {
    "beneficios": 13500.0,
    "custo_pessoal": 81000.0,
    "vagas_abertas": 2,
-   "dias_para_contratar": 29.4
+   "dias_para_contratar": 29.4,
+   "atestados_mais_15": 0,
+   "ferias_ate_30": 0,
+   "ferias_31_60": 0,
+   "ferias_61_90": 1,
+   "afastados": 0,
+   "estabilidades": 0,
+   "estabilidades_ate_90": 0,
+   "experiencia_ate_30": 2
   },
   {
    "mes": "2025-04",
@@ -569,7 +760,15 @@ window.DADOS_RH = {
    "beneficios": 31500.0,
    "custo_pessoal": 189000.0,
    "vagas_abertas": 0,
-   "dias_para_contratar": null
+   "dias_para_contratar": null,
+   "atestados_mais_15": 0,
+   "ferias_ate_30": 0,
+   "ferias_31_60": 1,
+   "ferias_61_90": 3,
+   "afastados": 0,
+   "estabilidades": 1,
+   "estabilidades_ate_90": 0,
+   "experiencia_ate_30": 1
   },
   {
    "mes": "2025-04",
@@ -589,7 +788,15 @@ window.DADOS_RH = {
    "beneficios": 60840.0,
    "custo_pessoal": 365040.0,
    "vagas_abertas": 1,
-   "dias_para_contratar": 28.2
+   "dias_para_contratar": 28.2,
+   "atestados_mais_15": 0,
+   "ferias_ate_30": 0,
+   "ferias_31_60": 0,
+   "ferias_61_90": 3,
+   "afastados": 0,
+   "estabilidades": 0,
+   "estabilidades_ate_90": 0,
+   "experiencia_ate_30": 2
   },
   {
    "mes": "2025-04",
@@ -609,7 +816,15 @@ window.DADOS_RH = {
    "beneficios": 28800.0,
    "custo_pessoal": 172800.0,
    "vagas_abertas": 0,
-   "dias_para_contratar": null
+   "dias_para_contratar": null,
+   "atestados_mais_15": 0,
+   "ferias_ate_30": 0,
+   "ferias_31_60": 0,
+   "ferias_61_90": 0,
+   "afastados": 0,
+   "estabilidades": 0,
+   "estabilidades_ate_90": 0,
+   "experiencia_ate_30": 0
   },
   {
    "mes": "2025-04",
@@ -629,7 +844,15 @@ window.DADOS_RH = {
    "beneficios": 68820.0,
    "custo_pessoal": 412920.0,
    "vagas_abertas": 2,
-   "dias_para_contratar": null
+   "dias_para_contratar": null,
+   "atestados_mais_15": 0,
+   "ferias_ate_30": 1,
+   "ferias_31_60": 3,
+   "ferias_61_90": 3,
+   "afastados": 0,
+   "estabilidades": 2,
+   "estabilidades_ate_90": 0,
+   "experiencia_ate_30": 2
   },
   {
    "mes": "2025-04",
@@ -649,7 +872,15 @@ window.DADOS_RH = {
    "beneficios": 51000.0,
    "custo_pessoal": 306000.0,
    "vagas_abertas": 4,
-   "dias_para_contratar": 54.6
+   "dias_para_contratar": 54.6,
+   "atestados_mais_15": 0,
+   "ferias_ate_30": 0,
+   "ferias_31_60": 1,
+   "ferias_61_90": 1,
+   "afastados": 0,
+   "estabilidades": 0,
+   "estabilidades_ate_90": 0,
+   "experiencia_ate_30": 1
   },
   {
    "mes": "2025-04",
@@ -669,7 +900,15 @@ window.DADOS_RH = {
    "beneficios": 13500.0,
    "custo_pessoal": 81000.0,
    "vagas_abertas": 2,
-   "dias_para_contratar": 26.0
+   "dias_para_contratar": 26.0,
+   "atestados_mais_15": 0,
+   "ferias_ate_30": 0,
+   "ferias_31_60": 1,
+   "ferias_61_90": 0,
+   "afastados": 0,
+   "estabilidades": 0,
+   "estabilidades_ate_90": 0,
+   "experiencia_ate_30": 0
   },
   {
    "mes": "2025-05",
@@ -689,7 +928,15 @@ window.DADOS_RH = {
    "beneficios": 31500.0,
    "custo_pessoal": 189000.0,
    "vagas_abertas": 1,
-   "dias_para_contratar": null
+   "dias_para_contratar": null,
+   "atestados_mais_15": 0,
+   "ferias_ate_30": 1,
+   "ferias_31_60": 2,
+   "ferias_61_90": 0,
+   "afastados": 0,
+   "estabilidades": 1,
+   "estabilidades_ate_90": 0,
+   "experiencia_ate_30": 0
   },
   {
    "mes": "2025-05",
@@ -709,7 +956,15 @@ window.DADOS_RH = {
    "beneficios": 61620.0,
    "custo_pessoal": 369720.0,
    "vagas_abertas": 2,
-   "dias_para_contratar": 24.4
+   "dias_para_contratar": 24.4,
+   "atestados_mais_15": 0,
+   "ferias_ate_30": 0,
+   "ferias_31_60": 2,
+   "ferias_61_90": 2,
+   "afastados": 0,
+   "estabilidades": 0,
+   "estabilidades_ate_90": 0,
+   "experiencia_ate_30": 0
   },
   {
    "mes": "2025-05",
@@ -729,7 +984,15 @@ window.DADOS_RH = {
    "beneficios": 28800.0,
    "custo_pessoal": 172800.0,
    "vagas_abertas": 1,
-   "dias_para_contratar": null
+   "dias_para_contratar": null,
+   "atestados_mais_15": 0,
+   "ferias_ate_30": 0,
+   "ferias_31_60": 0,
+   "ferias_61_90": 0,
+   "afastados": 0,
+   "estabilidades": 0,
+   "estabilidades_ate_90": 0,
+   "experiencia_ate_30": 0
   },
   {
    "mes": "2025-05",
@@ -749,7 +1012,15 @@ window.DADOS_RH = {
    "beneficios": 68820.0,
    "custo_pessoal": 412920.0,
    "vagas_abertas": 1,
-   "dias_para_contratar": 19.8
+   "dias_para_contratar": 19.8,
+   "atestados_mais_15": 1,
+   "ferias_ate_30": 1,
+   "ferias_31_60": 3,
+   "ferias_61_90": 2,
+   "afastados": 1,
+   "estabilidades": 2,
+   "estabilidades_ate_90": 0,
+   "experiencia_ate_30": 0
   },
   {
    "mes": "2025-05",
@@ -769,7 +1040,15 @@ window.DADOS_RH = {
    "beneficios": 51000.0,
    "custo_pessoal": 306000.0,
    "vagas_abertas": 4,
-   "dias_para_contratar": 52.4
+   "dias_para_contratar": 52.4,
+   "atestados_mais_15": 0,
+   "ferias_ate_30": 0,
+   "ferias_31_60": 1,
+   "ferias_61_90": 1,
+   "afastados": 0,
+   "estabilidades": 0,
+   "estabilidades_ate_90": 0,
+   "experiencia_ate_30": 1
   },
   {
    "mes": "2025-05",
@@ -789,7 +1068,15 @@ window.DADOS_RH = {
    "beneficios": 14250.0,
    "custo_pessoal": 85500.0,
    "vagas_abertas": 2,
-   "dias_para_contratar": 34.1
+   "dias_para_contratar": 34.1,
+   "atestados_mais_15": 0,
+   "ferias_ate_30": 0,
+   "ferias_31_60": 0,
+   "ferias_61_90": 1,
+   "afastados": 0,
+   "estabilidades": 0,
+   "estabilidades_ate_90": 0,
+   "experiencia_ate_30": 1
   },
   {
    "mes": "2025-06",
@@ -809,7 +1096,15 @@ window.DADOS_RH = {
    "beneficios": 31500.0,
    "custo_pessoal": 189000.0,
    "vagas_abertas": 2,
-   "dias_para_contratar": 25.1
+   "dias_para_contratar": 25.1,
+   "atestados_mais_15": 0,
+   "ferias_ate_30": 0,
+   "ferias_31_60": 0,
+   "ferias_61_90": 3,
+   "afastados": 0,
+   "estabilidades": 1,
+   "estabilidades_ate_90": 0,
+   "experiencia_ate_30": 0
   },
   {
    "mes": "2025-06",
@@ -829,7 +1124,15 @@ window.DADOS_RH = {
    "beneficios": 62400.0,
    "custo_pessoal": 374400.0,
    "vagas_abertas": 2,
-   "dias_para_contratar": 35.3
+   "dias_para_contratar": 35.3,
+   "atestados_mais_15": 0,
+   "ferias_ate_30": 0,
+   "ferias_31_60": 2,
+   "ferias_61_90": 2,
+   "afastados": 0,
+   "estabilidades": 0,
+   "estabilidades_ate_90": 0,
+   "experiencia_ate_30": 0
   },
   {
    "mes": "2025-06",
@@ -849,7 +1152,15 @@ window.DADOS_RH = {
    "beneficios": 29700.0,
    "custo_pessoal": 178200.0,
    "vagas_abertas": 2,
-   "dias_para_contratar": 25.9
+   "dias_para_contratar": 25.9,
+   "atestados_mais_15": 0,
+   "ferias_ate_30": 0,
+   "ferias_31_60": 0,
+   "ferias_61_90": 0,
+   "afastados": 0,
+   "estabilidades": 0,
+   "estabilidades_ate_90": 0,
+   "experiencia_ate_30": 0
   },
   {
    "mes": "2025-06",
@@ -869,7 +1180,15 @@ window.DADOS_RH = {
    "beneficios": 68820.0,
    "custo_pessoal": 412920.0,
    "vagas_abertas": 2,
-   "dias_para_contratar": 18.3
+   "dias_para_contratar": 18.3,
+   "atestados_mais_15": 0,
+   "ferias_ate_30": 2,
+   "ferias_31_60": 1,
+   "ferias_61_90": 5,
+   "afastados": 1,
+   "estabilidades": 2,
+   "estabilidades_ate_90": 0,
+   "experiencia_ate_30": 0
   },
   {
    "mes": "2025-06",
@@ -889,7 +1208,15 @@ window.DADOS_RH = {
    "beneficios": 51000.0,
    "custo_pessoal": 306000.0,
    "vagas_abertas": 4,
-   "dias_para_contratar": null
+   "dias_para_contratar": null,
+   "atestados_mais_15": 0,
+   "ferias_ate_30": 0,
+   "ferias_31_60": 1,
+   "ferias_61_90": 0,
+   "afastados": 0,
+   "estabilidades": 0,
+   "estabilidades_ate_90": 0,
+   "experiencia_ate_30": 1
   },
   {
    "mes": "2025-06",
@@ -909,7 +1236,15 @@ window.DADOS_RH = {
    "beneficios": 15000.0,
    "custo_pessoal": 90000.0,
    "vagas_abertas": 0,
-   "dias_para_contratar": null
+   "dias_para_contratar": null,
+   "atestados_mais_15": 0,
+   "ferias_ate_30": 0,
+   "ferias_31_60": 0,
+   "ferias_61_90": 0,
+   "afastados": 0,
+   "estabilidades": 0,
+   "estabilidades_ate_90": 0,
+   "experiencia_ate_30": 1
   },
   {
    "mes": "2025-07",
@@ -929,7 +1264,15 @@ window.DADOS_RH = {
    "beneficios": 31500.0,
    "custo_pessoal": 189000.0,
    "vagas_abertas": 1,
-   "dias_para_contratar": null
+   "dias_para_contratar": null,
+   "atestados_mais_15": 0,
+   "ferias_ate_30": 0,
+   "ferias_31_60": 2,
+   "ferias_61_90": 1,
+   "afastados": 0,
+   "estabilidades": 1,
+   "estabilidades_ate_90": 0,
+   "experiencia_ate_30": 0
   },
   {
    "mes": "2025-07",
@@ -949,7 +1292,15 @@ window.DADOS_RH = {
    "beneficios": 62400.0,
    "custo_pessoal": 374400.0,
    "vagas_abertas": 1,
-   "dias_para_contratar": 29.0
+   "dias_para_contratar": 29.0,
+   "atestados_mais_15": 0,
+   "ferias_ate_30": 0,
+   "ferias_31_60": 1,
+   "ferias_61_90": 2,
+   "afastados": 0,
+   "estabilidades": 0,
+   "estabilidades_ate_90": 0,
+   "experiencia_ate_30": 0
   },
   {
    "mes": "2025-07",
@@ -969,7 +1320,15 @@ window.DADOS_RH = {
    "beneficios": 31500.0,
    "custo_pessoal": 189000.0,
    "vagas_abertas": 2,
-   "dias_para_contratar": 31.1
+   "dias_para_contratar": 31.1,
+   "atestados_mais_15": 1,
+   "ferias_ate_30": 0,
+   "ferias_31_60": 0,
+   "ferias_61_90": 0,
+   "afastados": 1,
+   "estabilidades": 0,
+   "estabilidades_ate_90": 0,
+   "experiencia_ate_30": 0
   },
   {
    "mes": "2025-07",
@@ -989,7 +1348,15 @@ window.DADOS_RH = {
    "beneficios": 68820.0,
    "custo_pessoal": 412920.0,
    "vagas_abertas": 1,
-   "dias_para_contratar": 22.3
+   "dias_para_contratar": 22.3,
+   "atestados_mais_15": 1,
+   "ferias_ate_30": 1,
+   "ferias_31_60": 1,
+   "ferias_61_90": 0,
+   "afastados": 2,
+   "estabilidades": 3,
+   "estabilidades_ate_90": 1,
+   "experiencia_ate_30": 2
   },
   {
    "mes": "2025-07",
@@ -1009,7 +1376,15 @@ window.DADOS_RH = {
    "beneficios": 52275.0,
    "custo_pessoal": 313650.0,
    "vagas_abertas": 3,
-   "dias_para_contratar": 43.7
+   "dias_para_contratar": 43.7,
+   "atestados_mais_15": 0,
+   "ferias_ate_30": 0,
+   "ferias_31_60": 0,
+   "ferias_61_90": 1,
+   "afastados": 0,
+   "estabilidades": 0,
+   "estabilidades_ate_90": 0,
+   "experiencia_ate_30": 1
   },
   {
    "mes": "2025-07",
@@ -1029,7 +1404,15 @@ window.DADOS_RH = {
    "beneficios": 15000.0,
    "custo_pessoal": 90000.0,
    "vagas_abertas": 2,
-   "dias_para_contratar": null
+   "dias_para_contratar": null,
+   "atestados_mais_15": 0,
+   "ferias_ate_30": 0,
+   "ferias_31_60": 0,
+   "ferias_61_90": 0,
+   "afastados": 0,
+   "estabilidades": 0,
+   "estabilidades_ate_90": 0,
+   "experiencia_ate_30": 1
   },
   {
    "mes": "2025-08",
@@ -1049,7 +1432,15 @@ window.DADOS_RH = {
    "beneficios": 31500.0,
    "custo_pessoal": 189000.0,
    "vagas_abertas": 0,
-   "dias_para_contratar": null
+   "dias_para_contratar": null,
+   "atestados_mais_15": 0,
+   "ferias_ate_30": 0,
+   "ferias_31_60": 0,
+   "ferias_61_90": 2,
+   "afastados": 0,
+   "estabilidades": 1,
+   "estabilidades_ate_90": 0,
+   "experiencia_ate_30": 1
   },
   {
    "mes": "2025-08",
@@ -1069,7 +1460,15 @@ window.DADOS_RH = {
    "beneficios": 62400.0,
    "custo_pessoal": 374400.0,
    "vagas_abertas": 2,
-   "dias_para_contratar": 31.6
+   "dias_para_contratar": 31.6,
+   "atestados_mais_15": 0,
+   "ferias_ate_30": 1,
+   "ferias_31_60": 0,
+   "ferias_61_90": 0,
+   "afastados": 0,
+   "estabilidades": 1,
+   "estabilidades_ate_90": 0,
+   "experiencia_ate_30": 0
   },
   {
    "mes": "2025-08",
@@ -1089,7 +1488,15 @@ window.DADOS_RH = {
    "beneficios": 32400.0,
    "custo_pessoal": 194400.0,
    "vagas_abertas": 1,
-   "dias_para_contratar": null
+   "dias_para_contratar": null,
+   "atestados_mais_15": 0,
+   "ferias_ate_30": 0,
+   "ferias_31_60": 0,
+   "ferias_61_90": 1,
+   "afastados": 1,
+   "estabilidades": 0,
+   "estabilidades_ate_90": 0,
+   "experiencia_ate_30": 2
   },
   {
    "mes": "2025-08",
@@ -1109,7 +1516,15 @@ window.DADOS_RH = {
    "beneficios": 68820.0,
    "custo_pessoal": 412920.0,
    "vagas_abertas": 1,
-   "dias_para_contratar": 25.5
+   "dias_para_contratar": 25.5,
+   "atestados_mais_15": 1,
+   "ferias_ate_30": 0,
+   "ferias_31_60": 0,
+   "ferias_61_90": 1,
+   "afastados": 2,
+   "estabilidades": 3,
+   "estabilidades_ate_90": 1,
+   "experiencia_ate_30": 1
   },
   {
    "mes": "2025-08",
@@ -1129,7 +1544,15 @@ window.DADOS_RH = {
    "beneficios": 53550.0,
    "custo_pessoal": 321300.0,
    "vagas_abertas": 4,
-   "dias_para_contratar": null
+   "dias_para_contratar": null,
+   "atestados_mais_15": 0,
+   "ferias_ate_30": 0,
+   "ferias_31_60": 0,
+   "ferias_61_90": 0,
+   "afastados": 0,
+   "estabilidades": 0,
+   "estabilidades_ate_90": 0,
+   "experiencia_ate_30": 0
   },
   {
    "mes": "2025-08",
@@ -1149,7 +1572,15 @@ window.DADOS_RH = {
    "beneficios": 15750.0,
    "custo_pessoal": 94500.0,
    "vagas_abertas": 0,
-   "dias_para_contratar": 25.0
+   "dias_para_contratar": 25.0,
+   "atestados_mais_15": 0,
+   "ferias_ate_30": 0,
+   "ferias_31_60": 0,
+   "ferias_61_90": 1,
+   "afastados": 0,
+   "estabilidades": 0,
+   "estabilidades_ate_90": 0,
+   "experiencia_ate_30": 0
   },
   {
    "mes": "2025-09",
@@ -1169,7 +1600,15 @@ window.DADOS_RH = {
    "beneficios": 32130.0,
    "custo_pessoal": 192780.0,
    "vagas_abertas": 1,
-   "dias_para_contratar": 21.6
+   "dias_para_contratar": 21.6,
+   "atestados_mais_15": 0,
+   "ferias_ate_30": 0,
+   "ferias_31_60": 2,
+   "ferias_61_90": 0,
+   "afastados": 0,
+   "estabilidades": 1,
+   "estabilidades_ate_90": 0,
+   "experiencia_ate_30": 0
   },
   {
    "mes": "2025-09",
@@ -1189,7 +1628,15 @@ window.DADOS_RH = {
    "beneficios": 62400.0,
    "custo_pessoal": 374400.0,
    "vagas_abertas": 0,
-   "dias_para_contratar": 27.7
+   "dias_para_contratar": 27.7,
+   "atestados_mais_15": 0,
+   "ferias_ate_30": 0,
+   "ferias_31_60": 0,
+   "ferias_61_90": 1,
+   "afastados": 0,
+   "estabilidades": 1,
+   "estabilidades_ate_90": 0,
+   "experiencia_ate_30": 0
   },
   {
    "mes": "2025-09",
@@ -1209,7 +1656,15 @@ window.DADOS_RH = {
    "beneficios": 32400.0,
    "custo_pessoal": 194400.0,
    "vagas_abertas": 1,
-   "dias_para_contratar": null
+   "dias_para_contratar": null,
+   "atestados_mais_15": 0,
+   "ferias_ate_30": 0,
+   "ferias_31_60": 0,
+   "ferias_61_90": 1,
+   "afastados": 1,
+   "estabilidades": 0,
+   "estabilidades_ate_90": 0,
+   "experiencia_ate_30": 1
   },
   {
    "mes": "2025-09",
@@ -1229,7 +1684,15 @@ window.DADOS_RH = {
    "beneficios": 68820.0,
    "custo_pessoal": 412920.0,
    "vagas_abertas": 2,
-   "dias_para_contratar": 19.2
+   "dias_para_contratar": 19.2,
+   "atestados_mais_15": 0,
+   "ferias_ate_30": 0,
+   "ferias_31_60": 1,
+   "ferias_61_90": 2,
+   "afastados": 1,
+   "estabilidades": 3,
+   "estabilidades_ate_90": 1,
+   "experiencia_ate_30": 0
   },
   {
    "mes": "2025-09",
@@ -1249,7 +1712,15 @@ window.DADOS_RH = {
    "beneficios": 53550.0,
    "custo_pessoal": 321300.0,
    "vagas_abertas": 3,
-   "dias_para_contratar": null
+   "dias_para_contratar": null,
+   "atestados_mais_15": 0,
+   "ferias_ate_30": 0,
+   "ferias_31_60": 0,
+   "ferias_61_90": 0,
+   "afastados": 0,
+   "estabilidades": 0,
+   "estabilidades_ate_90": 0,
+   "experiencia_ate_30": 2
   },
   {
    "mes": "2025-09",
@@ -1269,7 +1740,15 @@ window.DADOS_RH = {
    "beneficios": 16500.0,
    "custo_pessoal": 99000.0,
    "vagas_abertas": 0,
-   "dias_para_contratar": null
+   "dias_para_contratar": null,
+   "atestados_mais_15": 0,
+   "ferias_ate_30": 0,
+   "ferias_31_60": 0,
+   "ferias_61_90": 0,
+   "afastados": 0,
+   "estabilidades": 0,
+   "estabilidades_ate_90": 0,
+   "experiencia_ate_30": 0
   },
   {
    "mes": "2025-10",
@@ -1289,7 +1768,15 @@ window.DADOS_RH = {
    "beneficios": 32760.0,
    "custo_pessoal": 196560.0,
    "vagas_abertas": 0,
-   "dias_para_contratar": null
+   "dias_para_contratar": null,
+   "atestados_mais_15": 0,
+   "ferias_ate_30": 0,
+   "ferias_31_60": 0,
+   "ferias_61_90": 2,
+   "afastados": 0,
+   "estabilidades": 1,
+   "estabilidades_ate_90": 0,
+   "experiencia_ate_30": 0
   },
   {
    "mes": "2025-10",
@@ -1309,7 +1796,15 @@ window.DADOS_RH = {
    "beneficios": 62400.0,
    "custo_pessoal": 374400.0,
    "vagas_abertas": 1,
-   "dias_para_contratar": 26.8
+   "dias_para_contratar": 26.8,
+   "atestados_mais_15": 0,
+   "ferias_ate_30": 0,
+   "ferias_31_60": 0,
+   "ferias_61_90": 3,
+   "afastados": 0,
+   "estabilidades": 1,
+   "estabilidades_ate_90": 0,
+   "experiencia_ate_30": 0
   },
   {
    "mes": "2025-10",
@@ -1329,7 +1824,15 @@ window.DADOS_RH = {
    "beneficios": 32400.0,
    "custo_pessoal": 194400.0,
    "vagas_abertas": 1,
-   "dias_para_contratar": null
+   "dias_para_contratar": null,
+   "atestados_mais_15": 0,
+   "ferias_ate_30": 0,
+   "ferias_31_60": 1,
+   "ferias_61_90": 2,
+   "afastados": 1,
+   "estabilidades": 0,
+   "estabilidades_ate_90": 0,
+   "experiencia_ate_30": 0
   },
   {
    "mes": "2025-10",
@@ -1349,7 +1852,15 @@ window.DADOS_RH = {
    "beneficios": 68820.0,
    "custo_pessoal": 412920.0,
    "vagas_abertas": 2,
-   "dias_para_contratar": 23.7
+   "dias_para_contratar": 23.7,
+   "atestados_mais_15": 1,
+   "ferias_ate_30": 0,
+   "ferias_31_60": 1,
+   "ferias_61_90": 2,
+   "afastados": 2,
+   "estabilidades": 2,
+   "estabilidades_ate_90": 0,
+   "experiencia_ate_30": 1
   },
   {
    "mes": "2025-10",
@@ -1369,7 +1880,15 @@ window.DADOS_RH = {
    "beneficios": 54825.0,
    "custo_pessoal": 328950.0,
    "vagas_abertas": 2,
-   "dias_para_contratar": 42.3
+   "dias_para_contratar": 42.3,
+   "atestados_mais_15": 0,
+   "ferias_ate_30": 0,
+   "ferias_31_60": 0,
+   "ferias_61_90": 2,
+   "afastados": 0,
+   "estabilidades": 0,
+   "estabilidades_ate_90": 0,
+   "experiencia_ate_30": 0
   },
   {
    "mes": "2025-10",
@@ -1389,7 +1908,15 @@ window.DADOS_RH = {
    "beneficios": 16500.0,
    "custo_pessoal": 99000.0,
    "vagas_abertas": 2,
-   "dias_para_contratar": null
+   "dias_para_contratar": null,
+   "atestados_mais_15": 0,
+   "ferias_ate_30": 0,
+   "ferias_31_60": 0,
+   "ferias_61_90": 1,
+   "afastados": 0,
+   "estabilidades": 0,
+   "estabilidades_ate_90": 0,
+   "experiencia_ate_30": 2
   },
   {
    "mes": "2025-11",
@@ -1409,7 +1936,15 @@ window.DADOS_RH = {
    "beneficios": 32760.0,
    "custo_pessoal": 196560.0,
    "vagas_abertas": 0,
-   "dias_para_contratar": null
+   "dias_para_contratar": null,
+   "atestados_mais_15": 0,
+   "ferias_ate_30": 0,
+   "ferias_31_60": 0,
+   "ferias_61_90": 0,
+   "afastados": 0,
+   "estabilidades": 1,
+   "estabilidades_ate_90": 0,
+   "experiencia_ate_30": 1
   },
   {
    "mes": "2025-11",
@@ -1429,7 +1964,15 @@ window.DADOS_RH = {
    "beneficios": 63180.0,
    "custo_pessoal": 379080.0,
    "vagas_abertas": 1,
-   "dias_para_contratar": 34.2
+   "dias_para_contratar": 34.2,
+   "atestados_mais_15": 0,
+   "ferias_ate_30": 0,
+   "ferias_31_60": 0,
+   "ferias_61_90": 1,
+   "afastados": 0,
+   "estabilidades": 3,
+   "estabilidades_ate_90": 0,
+   "experiencia_ate_30": 0
   },
   {
    "mes": "2025-11",
@@ -1449,7 +1992,15 @@ window.DADOS_RH = {
    "beneficios": 32400.0,
    "custo_pessoal": 194400.0,
    "vagas_abertas": 1,
-   "dias_para_contratar": null
+   "dias_para_contratar": null,
+   "atestados_mais_15": 0,
+   "ferias_ate_30": 0,
+   "ferias_31_60": 0,
+   "ferias_61_90": 0,
+   "afastados": 1,
+   "estabilidades": 0,
+   "estabilidades_ate_90": 0,
+   "experiencia_ate_30": 0
   },
   {
    "mes": "2025-11",
@@ -1469,7 +2020,15 @@ window.DADOS_RH = {
    "beneficios": 69285.0,
    "custo_pessoal": 415710.0,
    "vagas_abertas": 2,
-   "dias_para_contratar": 22.7
+   "dias_para_contratar": 22.7,
+   "atestados_mais_15": 1,
+   "ferias_ate_30": 0,
+   "ferias_31_60": 1,
+   "ferias_61_90": 4,
+   "afastados": 3,
+   "estabilidades": 2,
+   "estabilidades_ate_90": 1,
+   "experiencia_ate_30": 1
   },
   {
    "mes": "2025-11",
@@ -1489,7 +2048,15 @@ window.DADOS_RH = {
    "beneficios": 57375.0,
    "custo_pessoal": 344250.0,
    "vagas_abertas": 4,
-   "dias_para_contratar": 49.7
+   "dias_para_contratar": 49.7,
+   "atestados_mais_15": 0,
+   "ferias_ate_30": 0,
+   "ferias_31_60": 0,
+   "ferias_61_90": 2,
+   "afastados": 0,
+   "estabilidades": 0,
+   "estabilidades_ate_90": 0,
+   "experiencia_ate_30": 0
   },
   {
    "mes": "2025-11",
@@ -1509,7 +2076,15 @@ window.DADOS_RH = {
    "beneficios": 16500.0,
    "custo_pessoal": 99000.0,
    "vagas_abertas": 2,
-   "dias_para_contratar": null
+   "dias_para_contratar": null,
+   "atestados_mais_15": 0,
+   "ferias_ate_30": 0,
+   "ferias_31_60": 1,
+   "ferias_61_90": 2,
+   "afastados": 0,
+   "estabilidades": 0,
+   "estabilidades_ate_90": 0,
+   "experiencia_ate_30": 0
   },
   {
    "mes": "2025-12",
@@ -1529,7 +2104,15 @@ window.DADOS_RH = {
    "beneficios": 32130.0,
    "custo_pessoal": 192780.0,
    "vagas_abertas": 1,
-   "dias_para_contratar": null
+   "dias_para_contratar": null,
+   "atestados_mais_15": 0,
+   "ferias_ate_30": 0,
+   "ferias_31_60": 0,
+   "ferias_61_90": 1,
+   "afastados": 0,
+   "estabilidades": 1,
+   "estabilidades_ate_90": 0,
+   "experiencia_ate_30": 0
   },
   {
    "mes": "2025-12",
@@ -1549,7 +2132,15 @@ window.DADOS_RH = {
    "beneficios": 63960.0,
    "custo_pessoal": 383760.0,
    "vagas_abertas": 2,
-   "dias_para_contratar": 28.4
+   "dias_para_contratar": 28.4,
+   "atestados_mais_15": 0,
+   "ferias_ate_30": 0,
+   "ferias_31_60": 1,
+   "ferias_61_90": 2,
+   "afastados": 0,
+   "estabilidades": 3,
+   "estabilidades_ate_90": 0,
+   "experiencia_ate_30": 1
   },
   {
    "mes": "2025-12",
@@ -1569,7 +2160,15 @@ window.DADOS_RH = {
    "beneficios": 32400.0,
    "custo_pessoal": 194400.0,
    "vagas_abertas": 0,
-   "dias_para_contratar": null
+   "dias_para_contratar": null,
+   "atestados_mais_15": 0,
+   "ferias_ate_30": 0,
+   "ferias_31_60": 0,
+   "ferias_61_90": 3,
+   "afastados": 0,
+   "estabilidades": 0,
+   "estabilidades_ate_90": 0,
+   "experiencia_ate_30": 0
   },
   {
    "mes": "2025-12",
@@ -1589,7 +2188,15 @@ window.DADOS_RH = {
    "beneficios": 70215.0,
    "custo_pessoal": 421290.0,
    "vagas_abertas": 2,
-   "dias_para_contratar": 22.2
+   "dias_para_contratar": 22.2,
+   "atestados_mais_15": 0,
+   "ferias_ate_30": 0,
+   "ferias_31_60": 2,
+   "ferias_61_90": 0,
+   "afastados": 1,
+   "estabilidades": 2,
+   "estabilidades_ate_90": 1,
+   "experiencia_ate_30": 1
   },
   {
    "mes": "2025-12",
@@ -1609,7 +2216,15 @@ window.DADOS_RH = {
    "beneficios": 59925.0,
    "custo_pessoal": 359550.0,
    "vagas_abertas": 3,
-   "dias_para_contratar": 42.1
+   "dias_para_contratar": 42.1,
+   "atestados_mais_15": 0,
+   "ferias_ate_30": 0,
+   "ferias_31_60": 1,
+   "ferias_61_90": 2,
+   "afastados": 0,
+   "estabilidades": 0,
+   "estabilidades_ate_90": 0,
+   "experiencia_ate_30": 2
   },
   {
    "mes": "2025-12",
@@ -1629,7 +2244,15 @@ window.DADOS_RH = {
    "beneficios": 17250.0,
    "custo_pessoal": 103500.0,
    "vagas_abertas": 1,
-   "dias_para_contratar": 28.3
+   "dias_para_contratar": 28.3,
+   "atestados_mais_15": 0,
+   "ferias_ate_30": 2,
+   "ferias_31_60": 1,
+   "ferias_61_90": 0,
+   "afastados": 0,
+   "estabilidades": 0,
+   "estabilidades_ate_90": 0,
+   "experiencia_ate_30": 0
   },
   {
    "mes": "2026-01",
@@ -1649,7 +2272,15 @@ window.DADOS_RH = {
    "beneficios": 31500.0,
    "custo_pessoal": 189000.0,
    "vagas_abertas": 1,
-   "dias_para_contratar": 27.5
+   "dias_para_contratar": 27.5,
+   "atestados_mais_15": 0,
+   "ferias_ate_30": 0,
+   "ferias_31_60": 1,
+   "ferias_61_90": 0,
+   "afastados": 0,
+   "estabilidades": 1,
+   "estabilidades_ate_90": 0,
+   "experiencia_ate_30": 0
   },
   {
    "mes": "2026-01",
@@ -1669,7 +2300,15 @@ window.DADOS_RH = {
    "beneficios": 64740.0,
    "custo_pessoal": 388440.0,
    "vagas_abertas": 0,
-   "dias_para_contratar": 27.3
+   "dias_para_contratar": 27.3,
+   "atestados_mais_15": 0,
+   "ferias_ate_30": 1,
+   "ferias_31_60": 2,
+   "ferias_61_90": 1,
+   "afastados": 0,
+   "estabilidades": 3,
+   "estabilidades_ate_90": 0,
+   "experiencia_ate_30": 2
   },
   {
    "mes": "2026-01",
@@ -1689,7 +2328,15 @@ window.DADOS_RH = {
    "beneficios": 32400.0,
    "custo_pessoal": 194400.0,
    "vagas_abertas": 2,
-   "dias_para_contratar": null
+   "dias_para_contratar": null,
+   "atestados_mais_15": 0,
+   "ferias_ate_30": 1,
+   "ferias_31_60": 2,
+   "ferias_61_90": 0,
+   "afastados": 0,
+   "estabilidades": 0,
+   "estabilidades_ate_90": 0,
+   "experiencia_ate_30": 0
   },
   {
    "mes": "2026-01",
@@ -1709,7 +2356,15 @@ window.DADOS_RH = {
    "beneficios": 71145.0,
    "custo_pessoal": 426870.0,
    "vagas_abertas": 2,
-   "dias_para_contratar": 20.6
+   "dias_para_contratar": 20.6,
+   "atestados_mais_15": 1,
+   "ferias_ate_30": 0,
+   "ferias_31_60": 0,
+   "ferias_61_90": 1,
+   "afastados": 2,
+   "estabilidades": 2,
+   "estabilidades_ate_90": 2,
+   "experiencia_ate_30": 2
   },
   {
    "mes": "2026-01",
@@ -1729,7 +2384,15 @@ window.DADOS_RH = {
    "beneficios": 61200.0,
    "custo_pessoal": 367200.0,
    "vagas_abertas": 2,
-   "dias_para_contratar": null
+   "dias_para_contratar": null,
+   "atestados_mais_15": 0,
+   "ferias_ate_30": 1,
+   "ferias_31_60": 1,
+   "ferias_61_90": 0,
+   "afastados": 0,
+   "estabilidades": 0,
+   "estabilidades_ate_90": 0,
+   "experiencia_ate_30": 2
   },
   {
    "mes": "2026-01",
@@ -1749,7 +2412,15 @@ window.DADOS_RH = {
    "beneficios": 18000.0,
    "custo_pessoal": 108000.0,
    "vagas_abertas": 0,
-   "dias_para_contratar": null
+   "dias_para_contratar": null,
+   "atestados_mais_15": 0,
+   "ferias_ate_30": 0,
+   "ferias_31_60": 0,
+   "ferias_61_90": 1,
+   "afastados": 0,
+   "estabilidades": 0,
+   "estabilidades_ate_90": 0,
+   "experiencia_ate_30": 0
   },
   {
    "mes": "2026-02",
@@ -1769,7 +2440,15 @@ window.DADOS_RH = {
    "beneficios": 31500.0,
    "custo_pessoal": 189000.0,
    "vagas_abertas": 2,
-   "dias_para_contratar": 29.7
+   "dias_para_contratar": 29.7,
+   "atestados_mais_15": 0,
+   "ferias_ate_30": 0,
+   "ferias_31_60": 0,
+   "ferias_61_90": 1,
+   "afastados": 0,
+   "estabilidades": 1,
+   "estabilidades_ate_90": 0,
+   "experiencia_ate_30": 0
   },
   {
    "mes": "2026-02",
@@ -1789,7 +2468,15 @@ window.DADOS_RH = {
    "beneficios": 65520.0,
    "custo_pessoal": 393120.0,
    "vagas_abertas": 2,
-   "dias_para_contratar": null
+   "dias_para_contratar": null,
+   "atestados_mais_15": 1,
+   "ferias_ate_30": 0,
+   "ferias_31_60": 1,
+   "ferias_61_90": 2,
+   "afastados": 1,
+   "estabilidades": 3,
+   "estabilidades_ate_90": 1,
+   "experiencia_ate_30": 1
   },
   {
    "mes": "2026-02",
@@ -1809,7 +2496,15 @@ window.DADOS_RH = {
    "beneficios": 32400.0,
    "custo_pessoal": 194400.0,
    "vagas_abertas": 0,
-   "dias_para_contratar": null
+   "dias_para_contratar": null,
+   "atestados_mais_15": 0,
+   "ferias_ate_30": 0,
+   "ferias_31_60": 0,
+   "ferias_61_90": 0,
+   "afastados": 0,
+   "estabilidades": 0,
+   "estabilidades_ate_90": 0,
+   "experiencia_ate_30": 0
   },
   {
    "mes": "2026-02",
@@ -1829,7 +2524,15 @@ window.DADOS_RH = {
    "beneficios": 71145.0,
    "custo_pessoal": 426870.0,
    "vagas_abertas": 0,
-   "dias_para_contratar": null
+   "dias_para_contratar": null,
+   "atestados_mais_15": 0,
+   "ferias_ate_30": 0,
+   "ferias_31_60": 0,
+   "ferias_61_90": 1,
+   "afastados": 1,
+   "estabilidades": 1,
+   "estabilidades_ate_90": 1,
+   "experiencia_ate_30": 1
   },
   {
    "mes": "2026-02",
@@ -1849,7 +2552,15 @@ window.DADOS_RH = {
    "beneficios": 61200.0,
    "custo_pessoal": 367200.0,
    "vagas_abertas": 2,
-   "dias_para_contratar": null
+   "dias_para_contratar": null,
+   "atestados_mais_15": 0,
+   "ferias_ate_30": 1,
+   "ferias_31_60": 0,
+   "ferias_61_90": 2,
+   "afastados": 0,
+   "estabilidades": 0,
+   "estabilidades_ate_90": 0,
+   "experiencia_ate_30": 1
   },
   {
    "mes": "2026-02",
@@ -1869,7 +2580,15 @@ window.DADOS_RH = {
    "beneficios": 18750.0,
    "custo_pessoal": 112500.0,
    "vagas_abertas": 1,
-   "dias_para_contratar": 31.1
+   "dias_para_contratar": 31.1,
+   "atestados_mais_15": 0,
+   "ferias_ate_30": 0,
+   "ferias_31_60": 1,
+   "ferias_61_90": 0,
+   "afastados": 0,
+   "estabilidades": 0,
+   "estabilidades_ate_90": 0,
+   "experiencia_ate_30": 2
   },
   {
    "mes": "2026-03",
@@ -1889,7 +2608,15 @@ window.DADOS_RH = {
    "beneficios": 32760.0,
    "custo_pessoal": 196560.0,
    "vagas_abertas": 1,
-   "dias_para_contratar": 25.3
+   "dias_para_contratar": 25.3,
+   "atestados_mais_15": 0,
+   "ferias_ate_30": 0,
+   "ferias_31_60": 1,
+   "ferias_61_90": 1,
+   "afastados": 0,
+   "estabilidades": 1,
+   "estabilidades_ate_90": 1,
+   "experiencia_ate_30": 1
   },
   {
    "mes": "2026-03",
@@ -1909,7 +2636,15 @@ window.DADOS_RH = {
    "beneficios": 65520.0,
    "custo_pessoal": 393120.0,
    "vagas_abertas": 2,
-   "dias_para_contratar": 33.2
+   "dias_para_contratar": 33.2,
+   "atestados_mais_15": 1,
+   "ferias_ate_30": 0,
+   "ferias_31_60": 0,
+   "ferias_61_90": 2,
+   "afastados": 2,
+   "estabilidades": 3,
+   "estabilidades_ate_90": 2,
+   "experiencia_ate_30": 2
   },
   {
    "mes": "2026-03",
@@ -1929,7 +2664,15 @@ window.DADOS_RH = {
    "beneficios": 32400.0,
    "custo_pessoal": 194400.0,
    "vagas_abertas": 1,
-   "dias_para_contratar": null
+   "dias_para_contratar": null,
+   "atestados_mais_15": 0,
+   "ferias_ate_30": 0,
+   "ferias_31_60": 0,
+   "ferias_61_90": 1,
+   "afastados": 0,
+   "estabilidades": 0,
+   "estabilidades_ate_90": 0,
+   "experiencia_ate_30": 0
   },
   {
    "mes": "2026-03",
@@ -1949,7 +2692,15 @@ window.DADOS_RH = {
    "beneficios": 70680.0,
    "custo_pessoal": 424080.0,
    "vagas_abertas": 2,
-   "dias_para_contratar": 19.7
+   "dias_para_contratar": 19.7,
+   "atestados_mais_15": 1,
+   "ferias_ate_30": 0,
+   "ferias_31_60": 0,
+   "ferias_61_90": 3,
+   "afastados": 2,
+   "estabilidades": 2,
+   "estabilidades_ate_90": 1,
+   "experiencia_ate_30": 2
   },
   {
    "mes": "2026-03",
@@ -1969,7 +2720,15 @@ window.DADOS_RH = {
    "beneficios": 61200.0,
    "custo_pessoal": 367200.0,
    "vagas_abertas": 3,
-   "dias_para_contratar": null
+   "dias_para_contratar": null,
+   "atestados_mais_15": 0,
+   "ferias_ate_30": 0,
+   "ferias_31_60": 0,
+   "ferias_61_90": 0,
+   "afastados": 0,
+   "estabilidades": 0,
+   "estabilidades_ate_90": 0,
+   "experiencia_ate_30": 0
   },
   {
    "mes": "2026-03",
@@ -1989,7 +2748,15 @@ window.DADOS_RH = {
    "beneficios": 20250.0,
    "custo_pessoal": 121500.0,
    "vagas_abertas": 2,
-   "dias_para_contratar": 25.6
+   "dias_para_contratar": 25.6,
+   "atestados_mais_15": 0,
+   "ferias_ate_30": 0,
+   "ferias_31_60": 0,
+   "ferias_61_90": 0,
+   "afastados": 0,
+   "estabilidades": 0,
+   "estabilidades_ate_90": 0,
+   "experiencia_ate_30": 0
   },
   {
    "mes": "2026-04",
@@ -2009,7 +2776,15 @@ window.DADOS_RH = {
    "beneficios": 34020.0,
    "custo_pessoal": 204120.0,
    "vagas_abertas": 2,
-   "dias_para_contratar": null
+   "dias_para_contratar": null,
+   "atestados_mais_15": 0,
+   "ferias_ate_30": 1,
+   "ferias_31_60": 1,
+   "ferias_61_90": 0,
+   "afastados": 0,
+   "estabilidades": 1,
+   "estabilidades_ate_90": 1,
+   "experiencia_ate_30": 1
   },
   {
    "mes": "2026-04",
@@ -2029,7 +2804,15 @@ window.DADOS_RH = {
    "beneficios": 65520.0,
    "custo_pessoal": 393120.0,
    "vagas_abertas": 1,
-   "dias_para_contratar": 32.3
+   "dias_para_contratar": 32.3,
+   "atestados_mais_15": 0,
+   "ferias_ate_30": 0,
+   "ferias_31_60": 0,
+   "ferias_61_90": 0,
+   "afastados": 1,
+   "estabilidades": 4,
+   "estabilidades_ate_90": 3,
+   "experiencia_ate_30": 0
   },
   {
    "mes": "2026-04",
@@ -2049,7 +2832,15 @@ window.DADOS_RH = {
    "beneficios": 32400.0,
    "custo_pessoal": 194400.0,
    "vagas_abertas": 1,
-   "dias_para_contratar": null
+   "dias_para_contratar": null,
+   "atestados_mais_15": 0,
+   "ferias_ate_30": 0,
+   "ferias_31_60": 0,
+   "ferias_61_90": 1,
+   "afastados": 0,
+   "estabilidades": 0,
+   "estabilidades_ate_90": 0,
+   "experiencia_ate_30": 0
   },
   {
    "mes": "2026-04",
@@ -2069,7 +2860,15 @@ window.DADOS_RH = {
    "beneficios": 70680.0,
    "custo_pessoal": 424080.0,
    "vagas_abertas": 1,
-   "dias_para_contratar": 17.4
+   "dias_para_contratar": 17.4,
+   "atestados_mais_15": 0,
+   "ferias_ate_30": 0,
+   "ferias_31_60": 1,
+   "ferias_61_90": 1,
+   "afastados": 1,
+   "estabilidades": 1,
+   "estabilidades_ate_90": 0,
+   "experiencia_ate_30": 0
   },
   {
    "mes": "2026-04",
@@ -2089,7 +2888,15 @@ window.DADOS_RH = {
    "beneficios": 61200.0,
    "custo_pessoal": 367200.0,
    "vagas_abertas": 4,
-   "dias_para_contratar": null
+   "dias_para_contratar": null,
+   "atestados_mais_15": 0,
+   "ferias_ate_30": 0,
+   "ferias_31_60": 0,
+   "ferias_61_90": 1,
+   "afastados": 0,
+   "estabilidades": 0,
+   "estabilidades_ate_90": 0,
+   "experiencia_ate_30": 0
   },
   {
    "mes": "2026-04",
@@ -2109,7 +2916,15 @@ window.DADOS_RH = {
    "beneficios": 21000.0,
    "custo_pessoal": 126000.0,
    "vagas_abertas": 1,
-   "dias_para_contratar": 27.3
+   "dias_para_contratar": 27.3,
+   "atestados_mais_15": 0,
+   "ferias_ate_30": 0,
+   "ferias_31_60": 0,
+   "ferias_61_90": 0,
+   "afastados": 0,
+   "estabilidades": 0,
+   "estabilidades_ate_90": 0,
+   "experiencia_ate_30": 1
   },
   {
    "mes": "2026-05",
@@ -2129,7 +2944,15 @@ window.DADOS_RH = {
    "beneficios": 35721.0,
    "custo_pessoal": 214326.0,
    "vagas_abertas": 1,
-   "dias_para_contratar": null
+   "dias_para_contratar": null,
+   "atestados_mais_15": 0,
+   "ferias_ate_30": 0,
+   "ferias_31_60": 0,
+   "ferias_61_90": 1,
+   "afastados": 0,
+   "estabilidades": 0,
+   "estabilidades_ate_90": 0,
+   "experiencia_ate_30": 2
   },
   {
    "mes": "2026-05",
@@ -2149,7 +2972,15 @@ window.DADOS_RH = {
    "beneficios": 69615.0,
    "custo_pessoal": 417690.0,
    "vagas_abertas": 0,
-   "dias_para_contratar": 25.1
+   "dias_para_contratar": 25.1,
+   "atestados_mais_15": 0,
+   "ferias_ate_30": 0,
+   "ferias_31_60": 0,
+   "ferias_61_90": 1,
+   "afastados": 1,
+   "estabilidades": 3,
+   "estabilidades_ate_90": 2,
+   "experiencia_ate_30": 0
   },
   {
    "mes": "2026-05",
@@ -2169,7 +3000,15 @@ window.DADOS_RH = {
    "beneficios": 34965.0,
    "custo_pessoal": 209790.0,
    "vagas_abertas": 1,
-   "dias_para_contratar": 30.2
+   "dias_para_contratar": 30.2,
+   "atestados_mais_15": 0,
+   "ferias_ate_30": 0,
+   "ferias_31_60": 0,
+   "ferias_61_90": 3,
+   "afastados": 0,
+   "estabilidades": 0,
+   "estabilidades_ate_90": 0,
+   "experiencia_ate_30": 0
   },
   {
    "mes": "2026-05",
@@ -2189,7 +3028,15 @@ window.DADOS_RH = {
    "beneficios": 74702.25,
    "custo_pessoal": 448213.5,
    "vagas_abertas": 2,
-   "dias_para_contratar": 25.1
+   "dias_para_contratar": 25.1,
+   "atestados_mais_15": 0,
+   "ferias_ate_30": 0,
+   "ferias_31_60": 1,
+   "ferias_61_90": 3,
+   "afastados": 0,
+   "estabilidades": 1,
+   "estabilidades_ate_90": 0,
+   "experiencia_ate_30": 1
   },
   {
    "mes": "2026-05",
@@ -2209,7 +3056,15 @@ window.DADOS_RH = {
    "beneficios": 65598.75,
    "custo_pessoal": 393592.5,
    "vagas_abertas": 4,
-   "dias_para_contratar": 38.9
+   "dias_para_contratar": 38.9,
+   "atestados_mais_15": 0,
+   "ferias_ate_30": 0,
+   "ferias_31_60": 1,
+   "ferias_61_90": 2,
+   "afastados": 0,
+   "estabilidades": 2,
+   "estabilidades_ate_90": 0,
+   "experiencia_ate_30": 0
   },
   {
    "mes": "2026-05",
@@ -2229,7 +3084,15 @@ window.DADOS_RH = {
    "beneficios": 21262.5,
    "custo_pessoal": 127575.0,
    "vagas_abertas": 1,
-   "dias_para_contratar": null
+   "dias_para_contratar": null,
+   "atestados_mais_15": 0,
+   "ferias_ate_30": 0,
+   "ferias_31_60": 0,
+   "ferias_61_90": 1,
+   "afastados": 0,
+   "estabilidades": 0,
+   "estabilidades_ate_90": 0,
+   "experiencia_ate_30": 2
   },
   {
    "mes": "2026-06",
@@ -2249,7 +3112,15 @@ window.DADOS_RH = {
    "beneficios": 35721.0,
    "custo_pessoal": 214326.0,
    "vagas_abertas": 1,
-   "dias_para_contratar": 23.0
+   "dias_para_contratar": 23.0,
+   "atestados_mais_15": 0,
+   "ferias_ate_30": 0,
+   "ferias_31_60": 1,
+   "ferias_61_90": 0,
+   "afastados": 0,
+   "estabilidades": 0,
+   "estabilidades_ate_90": 0,
+   "experiencia_ate_30": 0
   },
   {
    "mes": "2026-06",
@@ -2269,7 +3140,15 @@ window.DADOS_RH = {
    "beneficios": 70434.0,
    "custo_pessoal": 422604.0,
    "vagas_abertas": 1,
-   "dias_para_contratar": 34.2
+   "dias_para_contratar": 34.2,
+   "atestados_mais_15": 0,
+   "ferias_ate_30": 0,
+   "ferias_31_60": 1,
+   "ferias_61_90": 2,
+   "afastados": 1,
+   "estabilidades": 2,
+   "estabilidades_ate_90": 1,
+   "experiencia_ate_30": 3
   },
   {
    "mes": "2026-06",
@@ -2289,7 +3168,15 @@ window.DADOS_RH = {
    "beneficios": 35910.0,
    "custo_pessoal": 215460.0,
    "vagas_abertas": 1,
-   "dias_para_contratar": null
+   "dias_para_contratar": null,
+   "atestados_mais_15": 0,
+   "ferias_ate_30": 0,
+   "ferias_31_60": 2,
+   "ferias_61_90": 2,
+   "afastados": 0,
+   "estabilidades": 0,
+   "estabilidades_ate_90": 0,
+   "experiencia_ate_30": 0
   },
   {
    "mes": "2026-06",
@@ -2309,7 +3196,15 @@ window.DADOS_RH = {
    "beneficios": 74702.25,
    "custo_pessoal": 448213.5,
    "vagas_abertas": 2,
-   "dias_para_contratar": null
+   "dias_para_contratar": null,
+   "atestados_mais_15": 1,
+   "ferias_ate_30": 0,
+   "ferias_31_60": 3,
+   "ferias_61_90": 2,
+   "afastados": 1,
+   "estabilidades": 2,
+   "estabilidades_ate_90": 0,
+   "experiencia_ate_30": 1
   },
   {
    "mes": "2026-06",
@@ -2329,7 +3224,15 @@ window.DADOS_RH = {
    "beneficios": 66937.5,
    "custo_pessoal": 401625.0,
    "vagas_abertas": 4,
-   "dias_para_contratar": null
+   "dias_para_contratar": null,
+   "atestados_mais_15": 0,
+   "ferias_ate_30": 0,
+   "ferias_31_60": 1,
+   "ferias_61_90": 0,
+   "afastados": 0,
+   "estabilidades": 2,
+   "estabilidades_ate_90": 0,
+   "experiencia_ate_30": 0
   },
   {
    "mes": "2026-06",
@@ -2349,7 +3252,15 @@ window.DADOS_RH = {
    "beneficios": 20475.0,
    "custo_pessoal": 122850.0,
    "vagas_abertas": 2,
-   "dias_para_contratar": 30.7
+   "dias_para_contratar": 30.7,
+   "atestados_mais_15": 0,
+   "ferias_ate_30": 0,
+   "ferias_31_60": 0,
+   "ferias_61_90": 0,
+   "afastados": 0,
+   "estabilidades": 0,
+   "estabilidades_ate_90": 0,
+   "experiencia_ate_30": 1
   },
   {
    "mes": "2026-07",
@@ -2369,7 +3280,15 @@ window.DADOS_RH = {
    "beneficios": 36382.5,
    "custo_pessoal": 218295.0,
    "vagas_abertas": 2,
-   "dias_para_contratar": 25.5
+   "dias_para_contratar": 25.5,
+   "atestados_mais_15": 0,
+   "ferias_ate_30": 1,
+   "ferias_31_60": 0,
+   "ferias_61_90": 1,
+   "afastados": 0,
+   "estabilidades": 1,
+   "estabilidades_ate_90": 0,
+   "experiencia_ate_30": 0
   },
   {
    "mes": "2026-07",
@@ -2389,7 +3308,15 @@ window.DADOS_RH = {
    "beneficios": 70434.0,
    "custo_pessoal": 422604.0,
    "vagas_abertas": 1,
-   "dias_para_contratar": 32.1
+   "dias_para_contratar": 32.1,
+   "atestados_mais_15": 2,
+   "ferias_ate_30": 0,
+   "ferias_31_60": 1,
+   "ferias_61_90": 0,
+   "afastados": 2,
+   "estabilidades": 1,
+   "estabilidades_ate_90": 0,
+   "experiencia_ate_30": 4
   },
   {
    "mes": "2026-07",
@@ -2409,7 +3336,15 @@ window.DADOS_RH = {
    "beneficios": 35910.0,
    "custo_pessoal": 215460.0,
    "vagas_abertas": 1,
-   "dias_para_contratar": null
+   "dias_para_contratar": null,
+   "atestados_mais_15": 0,
+   "ferias_ate_30": 0,
+   "ferias_31_60": 1,
+   "ferias_61_90": 0,
+   "afastados": 0,
+   "estabilidades": 0,
+   "estabilidades_ate_90": 0,
+   "experiencia_ate_30": 1
   },
   {
    "mes": "2026-07",
@@ -2429,7 +3364,15 @@ window.DADOS_RH = {
    "beneficios": 74214.0,
    "custo_pessoal": 445284.0,
    "vagas_abertas": 1,
-   "dias_para_contratar": 17.8
+   "dias_para_contratar": 17.8,
+   "atestados_mais_15": 1,
+   "ferias_ate_30": 0,
+   "ferias_31_60": 0,
+   "ferias_61_90": 2,
+   "afastados": 2,
+   "estabilidades": 3,
+   "estabilidades_ate_90": 0,
+   "experiencia_ate_30": 1
   },
   {
    "mes": "2026-07",
@@ -2449,7 +3392,15 @@ window.DADOS_RH = {
    "beneficios": 66937.5,
    "custo_pessoal": 401625.0,
    "vagas_abertas": 4,
-   "dias_para_contratar": null
+   "dias_para_contratar": null,
+   "atestados_mais_15": 0,
+   "ferias_ate_30": 0,
+   "ferias_31_60": 0,
+   "ferias_61_90": 1,
+   "afastados": 0,
+   "estabilidades": 2,
+   "estabilidades_ate_90": 0,
+   "experiencia_ate_30": 1
   },
   {
    "mes": "2026-07",
@@ -2469,7 +3420,15 @@ window.DADOS_RH = {
    "beneficios": 21262.5,
    "custo_pessoal": 127575.0,
    "vagas_abertas": 1,
-   "dias_para_contratar": 22.7
+   "dias_para_contratar": 22.7,
+   "atestados_mais_15": 0,
+   "ferias_ate_30": 0,
+   "ferias_31_60": 0,
+   "ferias_61_90": 0,
+   "afastados": 0,
+   "estabilidades": 0,
+   "estabilidades_ate_90": 0,
+   "experiencia_ate_30": 0
   },
   {
    "mes": "2026-08",
@@ -2489,7 +3448,15 @@ window.DADOS_RH = {
    "beneficios": 37044.0,
    "custo_pessoal": 222264.0,
    "vagas_abertas": 2,
-   "dias_para_contratar": 29.8
+   "dias_para_contratar": 29.8,
+   "atestados_mais_15": 0,
+   "ferias_ate_30": 0,
+   "ferias_31_60": 1,
+   "ferias_61_90": 1,
+   "afastados": 0,
+   "estabilidades": 1,
+   "estabilidades_ate_90": 0,
+   "experiencia_ate_30": 1
   },
   {
    "mes": "2026-08",
@@ -2509,7 +3476,15 @@ window.DADOS_RH = {
    "beneficios": 71253.0,
    "custo_pessoal": 427518.0,
    "vagas_abertas": 2,
-   "dias_para_contratar": 34.6
+   "dias_para_contratar": 34.6,
+   "atestados_mais_15": 1,
+   "ferias_ate_30": 0,
+   "ferias_31_60": 0,
+   "ferias_61_90": 2,
+   "afastados": 3,
+   "estabilidades": 1,
+   "estabilidades_ate_90": 0,
+   "experiencia_ate_30": 1
   },
   {
    "mes": "2026-08",
@@ -2529,7 +3504,15 @@ window.DADOS_RH = {
    "beneficios": 35910.0,
    "custo_pessoal": 215460.0,
    "vagas_abertas": 1,
-   "dias_para_contratar": 36.6
+   "dias_para_contratar": 36.6,
+   "atestados_mais_15": 0,
+   "ferias_ate_30": 1,
+   "ferias_31_60": 0,
+   "ferias_61_90": 1,
+   "afastados": 0,
+   "estabilidades": 0,
+   "estabilidades_ate_90": 0,
+   "experiencia_ate_30": 0
   },
   {
    "mes": "2026-08",
@@ -2549,7 +3532,15 @@ window.DADOS_RH = {
    "beneficios": 74214.0,
    "custo_pessoal": 445284.0,
    "vagas_abertas": 1,
-   "dias_para_contratar": 23.1
+   "dias_para_contratar": 23.1,
+   "atestados_mais_15": 1,
+   "ferias_ate_30": 0,
+   "ferias_31_60": 2,
+   "ferias_61_90": 3,
+   "afastados": 3,
+   "estabilidades": 3,
+   "estabilidades_ate_90": 0,
+   "experiencia_ate_30": 0
   },
   {
    "mes": "2026-08",
@@ -2569,7 +3560,15 @@ window.DADOS_RH = {
    "beneficios": 68276.25,
    "custo_pessoal": 409657.5,
    "vagas_abertas": 4,
-   "dias_para_contratar": 46.4
+   "dias_para_contratar": 46.4,
+   "atestados_mais_15": 0,
+   "ferias_ate_30": 0,
+   "ferias_31_60": 0,
+   "ferias_61_90": 0,
+   "afastados": 0,
+   "estabilidades": 2,
+   "estabilidades_ate_90": 0,
+   "experiencia_ate_30": 0
   },
   {
    "mes": "2026-08",
@@ -2589,7 +3588,15 @@ window.DADOS_RH = {
    "beneficios": 23625.0,
    "custo_pessoal": 141750.0,
    "vagas_abertas": 1,
-   "dias_para_contratar": 24.8
+   "dias_para_contratar": 24.8,
+   "atestados_mais_15": 0,
+   "ferias_ate_30": 0,
+   "ferias_31_60": 0,
+   "ferias_61_90": 0,
+   "afastados": 0,
+   "estabilidades": 0,
+   "estabilidades_ate_90": 0,
+   "experiencia_ate_30": 1
   },
   {
    "mes": "2026-09",
@@ -2609,7 +3616,15 @@ window.DADOS_RH = {
    "beneficios": 37044.0,
    "custo_pessoal": 222264.0,
    "vagas_abertas": 2,
-   "dias_para_contratar": 22.9
+   "dias_para_contratar": 22.9,
+   "atestados_mais_15": 0,
+   "ferias_ate_30": 1,
+   "ferias_31_60": 0,
+   "ferias_61_90": 0,
+   "afastados": 0,
+   "estabilidades": 1,
+   "estabilidades_ate_90": 0,
+   "experiencia_ate_30": 1
   },
   {
    "mes": "2026-09",
@@ -2629,7 +3644,15 @@ window.DADOS_RH = {
    "beneficios": 72072.0,
    "custo_pessoal": 432432.0,
    "vagas_abertas": 2,
-   "dias_para_contratar": 33.6
+   "dias_para_contratar": 33.6,
+   "atestados_mais_15": 0,
+   "ferias_ate_30": 0,
+   "ferias_31_60": 1,
+   "ferias_61_90": 0,
+   "afastados": 1,
+   "estabilidades": 2,
+   "estabilidades_ate_90": 0,
+   "experiencia_ate_30": 0
   },
   {
    "mes": "2026-09",
@@ -2649,7 +3672,15 @@ window.DADOS_RH = {
    "beneficios": 35910.0,
    "custo_pessoal": 215460.0,
    "vagas_abertas": 2,
-   "dias_para_contratar": null
+   "dias_para_contratar": null,
+   "atestados_mais_15": 0,
+   "ferias_ate_30": 0,
+   "ferias_31_60": 1,
+   "ferias_61_90": 0,
+   "afastados": 0,
+   "estabilidades": 0,
+   "estabilidades_ate_90": 0,
+   "experiencia_ate_30": 0
   },
   {
    "mes": "2026-09",
@@ -2669,7 +3700,15 @@ window.DADOS_RH = {
    "beneficios": 74214.0,
    "custo_pessoal": 445284.0,
    "vagas_abertas": 2,
-   "dias_para_contratar": 18.7
+   "dias_para_contratar": 18.7,
+   "atestados_mais_15": 0,
+   "ferias_ate_30": 0,
+   "ferias_31_60": 2,
+   "ferias_61_90": 1,
+   "afastados": 2,
+   "estabilidades": 3,
+   "estabilidades_ate_90": 1,
+   "experiencia_ate_30": 2
   },
   {
    "mes": "2026-09",
@@ -2689,7 +3728,15 @@ window.DADOS_RH = {
    "beneficios": 69615.0,
    "custo_pessoal": 417690.0,
    "vagas_abertas": 4,
-   "dias_para_contratar": null
+   "dias_para_contratar": null,
+   "atestados_mais_15": 0,
+   "ferias_ate_30": 0,
+   "ferias_31_60": 0,
+   "ferias_61_90": 0,
+   "afastados": 0,
+   "estabilidades": 2,
+   "estabilidades_ate_90": 0,
+   "experiencia_ate_30": 0
   },
   {
    "mes": "2026-09",
@@ -2709,7 +3756,15 @@ window.DADOS_RH = {
    "beneficios": 25200.0,
    "custo_pessoal": 151200.0,
    "vagas_abertas": 2,
-   "dias_para_contratar": 24.9
+   "dias_para_contratar": 24.9,
+   "atestados_mais_15": 0,
+   "ferias_ate_30": 0,
+   "ferias_31_60": 0,
+   "ferias_61_90": 1,
+   "afastados": 0,
+   "estabilidades": 0,
+   "estabilidades_ate_90": 0,
+   "experiencia_ate_30": 2
   },
   {
    "mes": "2026-10",
@@ -2729,7 +3784,15 @@ window.DADOS_RH = {
    "beneficios": 37044.0,
    "custo_pessoal": 222264.0,
    "vagas_abertas": 1,
-   "dias_para_contratar": 29.3
+   "dias_para_contratar": 29.3,
+   "atestados_mais_15": 0,
+   "ferias_ate_30": 0,
+   "ferias_31_60": 0,
+   "ferias_61_90": 2,
+   "afastados": 0,
+   "estabilidades": 1,
+   "estabilidades_ate_90": 0,
+   "experiencia_ate_30": 1
   },
   {
    "mes": "2026-10",
@@ -2749,7 +3812,15 @@ window.DADOS_RH = {
    "beneficios": 72072.0,
    "custo_pessoal": 432432.0,
    "vagas_abertas": 2,
-   "dias_para_contratar": 27.6
+   "dias_para_contratar": 27.6,
+   "atestados_mais_15": 0,
+   "ferias_ate_30": 0,
+   "ferias_31_60": 0,
+   "ferias_61_90": 1,
+   "afastados": 1,
+   "estabilidades": 3,
+   "estabilidades_ate_90": 1,
+   "experiencia_ate_30": 0
   },
   {
    "mes": "2026-10",
@@ -2769,7 +3840,15 @@ window.DADOS_RH = {
    "beneficios": 35910.0,
    "custo_pessoal": 215460.0,
    "vagas_abertas": 2,
-   "dias_para_contratar": null
+   "dias_para_contratar": null,
+   "atestados_mais_15": 0,
+   "ferias_ate_30": 0,
+   "ferias_31_60": 0,
+   "ferias_61_90": 0,
+   "afastados": 0,
+   "estabilidades": 0,
+   "estabilidades_ate_90": 0,
+   "experiencia_ate_30": 1
   },
   {
    "mes": "2026-10",
@@ -2789,7 +3868,15 @@ window.DADOS_RH = {
    "beneficios": 74214.0,
    "custo_pessoal": 445284.0,
    "vagas_abertas": 1,
-   "dias_para_contratar": 20.9
+   "dias_para_contratar": 20.9,
+   "atestados_mais_15": 0,
+   "ferias_ate_30": 0,
+   "ferias_31_60": 1,
+   "ferias_61_90": 4,
+   "afastados": 2,
+   "estabilidades": 4,
+   "estabilidades_ate_90": 1,
+   "experiencia_ate_30": 1
   },
   {
    "mes": "2026-10",
@@ -2809,7 +3896,15 @@ window.DADOS_RH = {
    "beneficios": 70953.75,
    "custo_pessoal": 425722.5,
    "vagas_abertas": 3,
-   "dias_para_contratar": 49.2
+   "dias_para_contratar": 49.2,
+   "atestados_mais_15": 0,
+   "ferias_ate_30": 0,
+   "ferias_31_60": 1,
+   "ferias_61_90": 0,
+   "afastados": 0,
+   "estabilidades": 2,
+   "estabilidades_ate_90": 0,
+   "experiencia_ate_30": 1
   },
   {
    "mes": "2026-10",
@@ -2829,7 +3924,15 @@ window.DADOS_RH = {
    "beneficios": 25200.0,
    "custo_pessoal": 151200.0,
    "vagas_abertas": 1,
-   "dias_para_contratar": 23.5
+   "dias_para_contratar": 23.5,
+   "atestados_mais_15": 0,
+   "ferias_ate_30": 0,
+   "ferias_31_60": 1,
+   "ferias_61_90": 1,
+   "afastados": 0,
+   "estabilidades": 0,
+   "estabilidades_ate_90": 0,
+   "experiencia_ate_30": 3
   },
   {
    "mes": "2026-11",
@@ -2849,7 +3952,15 @@ window.DADOS_RH = {
    "beneficios": 37044.0,
    "custo_pessoal": 222264.0,
    "vagas_abertas": 2,
-   "dias_para_contratar": null
+   "dias_para_contratar": null,
+   "atestados_mais_15": 0,
+   "ferias_ate_30": 0,
+   "ferias_31_60": 1,
+   "ferias_61_90": 0,
+   "afastados": 0,
+   "estabilidades": 1,
+   "estabilidades_ate_90": 0,
+   "experiencia_ate_30": 1
   },
   {
    "mes": "2026-11",
@@ -2869,7 +3980,15 @@ window.DADOS_RH = {
    "beneficios": 72072.0,
    "custo_pessoal": 432432.0,
    "vagas_abertas": 2,
-   "dias_para_contratar": null
+   "dias_para_contratar": null,
+   "atestados_mais_15": 1,
+   "ferias_ate_30": 0,
+   "ferias_31_60": 1,
+   "ferias_61_90": 1,
+   "afastados": 2,
+   "estabilidades": 3,
+   "estabilidades_ate_90": 1,
+   "experiencia_ate_30": 0
   },
   {
    "mes": "2026-11",
@@ -2889,7 +4008,15 @@ window.DADOS_RH = {
    "beneficios": 35910.0,
    "custo_pessoal": 215460.0,
    "vagas_abertas": 1,
-   "dias_para_contratar": null
+   "dias_para_contratar": null,
+   "atestados_mais_15": 0,
+   "ferias_ate_30": 0,
+   "ferias_31_60": 0,
+   "ferias_61_90": 1,
+   "afastados": 0,
+   "estabilidades": 0,
+   "estabilidades_ate_90": 0,
+   "experiencia_ate_30": 0
   },
   {
    "mes": "2026-11",
@@ -2909,7 +4036,15 @@ window.DADOS_RH = {
    "beneficios": 75190.5,
    "custo_pessoal": 451143.0,
    "vagas_abertas": 1,
-   "dias_para_contratar": 18.9
+   "dias_para_contratar": 18.9,
+   "atestados_mais_15": 0,
+   "ferias_ate_30": 1,
+   "ferias_31_60": 1,
+   "ferias_61_90": 2,
+   "afastados": 1,
+   "estabilidades": 4,
+   "estabilidades_ate_90": 2,
+   "experiencia_ate_30": 2
   },
   {
    "mes": "2026-11",
@@ -2929,7 +4064,15 @@ window.DADOS_RH = {
    "beneficios": 72292.5,
    "custo_pessoal": 433755.0,
    "vagas_abertas": 3,
-   "dias_para_contratar": null
+   "dias_para_contratar": null,
+   "atestados_mais_15": 0,
+   "ferias_ate_30": 0,
+   "ferias_31_60": 0,
+   "ferias_61_90": 1,
+   "afastados": 0,
+   "estabilidades": 2,
+   "estabilidades_ate_90": 0,
+   "experiencia_ate_30": 0
   },
   {
    "mes": "2026-11",
@@ -2949,7 +4092,15 @@ window.DADOS_RH = {
    "beneficios": 25200.0,
    "custo_pessoal": 151200.0,
    "vagas_abertas": 2,
-   "dias_para_contratar": 30.2
+   "dias_para_contratar": 30.2,
+   "atestados_mais_15": 0,
+   "ferias_ate_30": 0,
+   "ferias_31_60": 0,
+   "ferias_61_90": 0,
+   "afastados": 0,
+   "estabilidades": 0,
+   "estabilidades_ate_90": 0,
+   "experiencia_ate_30": 1
   }
  ]
 };

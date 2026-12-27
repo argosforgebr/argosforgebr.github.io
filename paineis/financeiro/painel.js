@@ -23,9 +23,9 @@
   const CARTOES = [
     { id: "receita", rotulo: "Receita bruta", f: fmt.reaisCurto, menorMelhor: false, tipo: "rs" },
     { id: "lucro", rotulo: "Lucro líquido", f: fmt.reaisCurto, menorMelhor: false, tipo: "rs" },
-    { id: "margem", rotulo: "Margem líquida", f: (v) => fmt.pct(v), meta: M.margem_liquida, menorMelhor: false, tipo: "pct" },
+    { id: "margem", rotulo: "Margem líquida", baseTxt: "da receita bruta", f: (v) => fmt.pct(v), meta: M.margem_liquida, menorMelhor: false, tipo: "pct" },
     { id: "saldo", rotulo: "Saldo de caixa", f: fmt.reaisCurto, meta: M.saldo_minimo, menorMelhor: false, tipo: "rs", metaTxt: "mínimo " + fmt.reaisCurto(M.saldo_minimo) },
-    { id: "inad", rotulo: "Inadimplência", f: (v) => fmt.pct(v), meta: M.inadimplencia, menorMelhor: true, tipo: "pct" },
+    { id: "inad", rotulo: "Inadimplência", baseTxt: "do total a receber", f: (v) => fmt.pct(v), meta: M.inadimplencia, menorMelhor: true, tipo: "pct" },
     { id: "execucao", rotulo: "Despesas × orçamento", f: (v) => fmt.pct(v), meta: 100, menorMelhor: true, tipo: "pct", metaTxt: "limite 100% do orçado" },
     { id: "pmr", rotulo: "Prazo médio de recebimento", f: (v) => fmt.int(v), un: "dias", meta: M.prazo_medio_recebimento, menorMelhor: true, tipo: "int" },
   ];
@@ -48,7 +48,7 @@
       const div = document.createElement("div"); div.className = "kpi" + (fora ? " alerta" : "");
       div.innerHTML = `<div class="rotulo">${c.rotulo}</div>
         <div class="valor">${c.tipo === "pct" ? valor.replace("%", '<span class="pc">%</span>') : valor}${c.un ? `<small>${c.un}</small>` : ""}</div>
-        <div class="comp">${seta(v, kA[c.id], c.menorMelhor, c.tipo)}</div><div class="comp"><span class="meta">${metaTxt}</span></div><div class="mini"></div>`;
+        <div class="comp">${seta(v, kA[c.id], c.menorMelhor, c.tipo)}</div><div class="comp">${c.baseTxt ? `<span class="meta">${c.baseTxt}</span>` : ""}<span class="meta">${c.baseTxt ? "· " : ""}${metaTxt}</span></div><div class="mini"></div>`;
       el.appendChild(div);
       echarts.init(div.querySelector(".mini")).setOption({ grid: { left: 0, right: 0, top: 2, bottom: 2 }, xAxis: { type: "category", show: false }, yAxis: { type: "value", show: false, scale: true },
         series: [{ type: "line", data: serie(c.id), smooth: true, symbol: "none", lineStyle: { width: 2, color: fora ? cores.ruim : cores.ciano },
@@ -81,12 +81,17 @@
       else { const novo = acum + v; invis.push(Math.round(novo)); vis.push(Math.round(-v)); cor.push(cores.lilas); valores.push(v); acum = novo; }
     });
     cor[cor.length - 1] = l.lucro_liquido / rb * 100 < M.margem_liquida ? cores.ruim : cores.ciano;
-    gDre.setOption({ ...base(), legend: { show: false }, grid: { ...base().grid, bottom: 10 },
-      xAxis: eixoCat(passos.map((p) => p[0]), { axisLabel: { color: cores.suave, interval: 0, rotate: 35, fontSize: 11 } }), yAxis: eixoVal((v) => fmt.reaisCurto(v)),
+    // celular: cascata deitada, uma linha por item, para nome e valor caberem
+    const el = document.getElementById("g-dre"), deitada = el.clientWidth < 420;
+    el.style.height = deitada ? "400px" : "300px"; gDre.resize();
+    const eixoItens = deitada ? eixoCat(passos.map((p) => p[0]), { inverse: true, axisLabel: { color: cores.suave, interval: 0, fontSize: 11 } }) : eixoCat(passos.map((p) => p[0]), { axisLabel: { color: cores.suave, interval: 0, rotate: 35, fontSize: 11 } });
+    const eixoReais = eixoVal((v) => fmt.reaisCurto(v), deitada ? { axisLabel: { show: false } } : {});
+    gDre.setOption({ ...base(), legend: { show: false }, grid: { ...base().grid, bottom: 10, ...(deitada ? { top: 4, right: 52 } : {}) },
+      xAxis: deitada ? eixoReais : eixoItens, yAxis: deitada ? eixoItens : eixoReais,
       tooltip: { ...base().tooltip, formatter: (ps) => { const i = ps[0].dataIndex; return passos[i][0] + "<br>" + (valores[i] < 0 ? "− " : "") + fmt.reais(Math.abs(valores[i])) + " (" + fmt.pct(Math.abs(valores[i]) / rb * 100) + " da receita)"; } },
       series: [{ type: "bar", stack: "c", data: invis, itemStyle: { color: "transparent" }, emphasis: { disabled: true } },
         { type: "bar", stack: "c", data: vis.map((v, i) => ({ value: v, itemStyle: { color: cor[i], borderRadius: 3 } })),
-          label: { show: true, position: "top", color: cores.suave, fontSize: 10.5, formatter: (p) => fmt.reaisCurto(Math.abs(valores[p.dataIndex])).replace("R$ ", "") } }] }, true);
+          label: { show: true, position: deitada ? "right" : "top", color: cores.suave, fontSize: 10.5, formatter: (p) => fmt.reaisCurto(Math.abs(valores[p.dataIndex])).replace("R$ ", "") } }] }, true);
   }
   function orcamento(mes) {
     const l = linha(mes), cats = DESPESAS.slice().sort((a, b) => l.real[a] - l.real[b]);
@@ -121,7 +126,7 @@
           itemStyle: { color: (p) => p.value < M.saldo_minimo ? cores.ruim : "#fff" },
           markLine: { symbol: "none", silent: true, label: { show: false }, lineStyle: { type: "dashed", color: cores.atencao }, data: [{ yAxis: M.saldo_minimo }] } }] }, true);
     // contas da semana
-    const sem = semanas[0], fimSem = new Date(REF); fimSem.setDate(fimSem.getDate() + 4);
+    const sem = semanas[0], fimSem = new Date(REF); fimSem.setDate(fimSem.getDate() + 6);   // semana de 7 dias, a mesma do gráfico de fluxo
     document.getElementById("ajuda-semana").textContent = "De " + dataLonga(REF) + " a " + dataLonga(fimSem) + " · maiores valores";
     const bloco = (tipo, titulo, cls) => {
       const its = sem.itens.filter((t) => t.tipo === tipo).sort((a, b) => b.valor - a.valor), tot = its.reduce((x, t) => x + t.valor, 0);
@@ -134,8 +139,8 @@
     const faixas = ["1 a 30 dias", "31 a 60 dias", "61 a 90 dias", "mais de 90 dias"];
     const venc = D.titulos.filter((t) => t.tipo === "vencido"), porFaixa = faixas.map((f) => venc.filter((t) => t.descricao.endsWith(f)).reduce((x, t) => x + t.valor, 0));
     const total = porFaixa.reduce((a, b) => a + b, 0);
-    document.getElementById("ajuda-inad").textContent = "Títulos vencidos em " + dataLonga(REF) + " · total de " + fmt.reais(total) + " em " + venc.length + " títulos";
-    gInad.setOption({ ...base(), legend: { show: false }, xAxis: eixoCat(faixas, { axisLabel: { color: cores.suave, interval: 0 } }), yAxis: eixoVal((v) => fmt.reaisCurto(v)),
+    document.getElementById("ajuda-inad").textContent = "Títulos vencidos em " + dataLonga(REF) + " · total de " + fmt.reais(total) + " em " + venc.length + " títulos · % = parte do total vencido";
+    gInad.setOption({ ...base(), legend: { show: false }, xAxis: eixoCat(faixas, { axisLabel: { color: cores.suave, interval: 0, ...(gInad.getWidth() < 420 ? { width: 54, overflow: "break" } : {}) } }), yAxis: eixoVal((v) => fmt.reaisCurto(v)),
       tooltip: { ...base().tooltip, valueFormatter: (v) => fmt.reais(v) },
       series: [{ type: "bar", barWidth: "50%", data: porFaixa.map((v, i) => ({ value: Math.round(v), itemStyle: { color: [cores.ciano, cores.azul, cores.atencao, cores.ruim][i], borderRadius: [5, 5, 0, 0] } })),
         label: { show: true, position: "top", color: cores.suave, formatter: (p) => fmt.reaisCurto(p.value) + " · " + fmt.pct(p.value / total * 100, 0) } }] }, true);
@@ -145,12 +150,12 @@
   // ---------- alertas ----------
   function alertas(mes, cx) {
     const k = ind(mes), l = k.l, lista = [];
-    if (k.margem < M.margem_liquida) lista.push(`<b>Margem líquida</b> de ${fmt.pct(k.margem)}, abaixo da meta de ${fmt.pct(M.margem_liquida)}. O custo de pessoal está em ${fmt.pct(l.real["Pessoal"] / k.receita * 100)} da receita.`);
-    if (k.inad > M.inadimplencia) lista.push(`<b>Inadimplência</b> em ${fmt.pct(k.inad)} (meta ${fmt.pct(M.inadimplencia)}). Vale cobrar os títulos com mais de 60 dias.`);
+    if (k.margem < M.margem_liquida) lista.push(`<b>Margem líquida</b> de ${fmt.pct(k.margem)} da receita bruta, abaixo da meta de ${fmt.pct(M.margem_liquida)}. O custo com pessoal está em ${fmt.pct(l.real["Pessoal"] / k.receita * 100)} da receita.`);
+    if (k.inad > M.inadimplencia) lista.push(`<b>Inadimplência</b> em ${fmt.pct(k.inad)} do total a receber (meta ${fmt.pct(M.inadimplencia)}). Vale cobrar os títulos com mais de 60 dias.`);
     DESPESAS.forEach((c) => { const d = (l.real[c] / l.orcado[c] - 1) * 100; if (d > 15) lista.push(`<b>${c}</b> ${fmt.pct(d, 0)} acima do orçado (${fmt.reais(l.real[c] - l.orcado[c])} a mais).`); });
     if (mes === D.meses[D.meses.length - 1]) {
       const minI = cx.saldos.indexOf(Math.min(...cx.saldos));
-      if (cx.saldos[minI] < M.saldo_minimo) lista.push(`<b>Caixa</b> previsto em ${fmt.reaisCurto(cx.saldos[minI])} na semana de ${cx.semanas[minI].ini.toLocaleDateString("pt-BR")}, abaixo do mínimo de ${fmt.reaisCurto(M.saldo_minimo)} (13º salário e impostos).`);
+      if (cx.saldos[minI] < M.saldo_minimo) lista.push(`<b>Caixa</b> previsto em ${fmt.reaisCurto(cx.saldos[minI])} na semana de ${cx.semanas[minI].ini.toLocaleDateString("pt-BR")}, abaixo do mínimo de ${fmt.reaisCurto(M.saldo_minimo)} (13º salário, impostos e retirada de lucros).`);
     }
     document.getElementById("alertas").innerHTML = lista.length ? lista.slice(0, 5).map((t) => `<li><span class="ic">▲</span><span>${t}</span></li>`).join("")
       : `<li class="ok"><span class="ic">✓</span><span>Todos os indicadores dentro da meta neste mês.</span></li>`;

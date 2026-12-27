@@ -974,7 +974,7 @@ window.DADOS_FIN = {
    "tipo": "pagar",
    "quem": "Governo (INSS e IR retido)",
    "descricao": "Encargos sobre a folha",
-   "vencimento": "2026-12-20",
+   "vencimento": "2026-12-18",
    "valor": 296528.4
   },
   {
@@ -982,7 +982,7 @@ window.DADOS_FIN = {
    "tipo": "pagar",
    "quem": "Governo (impostos)",
    "descricao": "Impostos sobre vendas",
-   "vencimento": "2026-12-20",
+   "vencimento": "2026-12-18",
    "valor": 575620.29
   },
   {
@@ -2438,7 +2438,7 @@ window.DADOS_FIN = {
    "tipo": "pagar",
    "quem": "Governo (INSS e IR retido)",
    "descricao": "Encargos sobre a folha",
-   "vencimento": "2027-02-20",
+   "vencimento": "2027-02-19",
    "valor": 296528.4
   },
   {
@@ -2446,7 +2446,7 @@ window.DADOS_FIN = {
    "tipo": "pagar",
    "quem": "Governo (impostos)",
    "descricao": "Impostos sobre vendas",
-   "vencimento": "2027-02-20",
+   "vencimento": "2027-02-19",
    "valor": 575620.29
   },
   {

@@ -20,23 +20,28 @@
   <section class="kpis" id="kpis"></section>
 
   <section class="linha l-2">
-    <div class="bloco"><h2>Rotatividade nos últimos 12 meses</h2><p class="ajuda">% ao mês · linha tracejada = meta</p><div class="graf" id="g-rot"></div></div>
-    <div class="bloco"><h2>Pontos de atenção</h2><p class="ajuda">Gerados automaticamente a partir das metas</p><ul class="alertas" id="alertas"></ul></div>
+    <div class="bloco"><h2>Controles do DP</h2><p class="ajuda">Situação no último dia do mês, só quantidades · horas de afastados não contam como ausência</p><div class="kpis" id="controles"></div></div>
+    <div class="bloco"><h2>Férias perto do limite por área</h2><p class="ajuda">Pessoas sem férias marcadas, pelo tempo que falta para o prazo terminar</p><div class="graf" id="g-ferias" style="height:190px"></div></div>
   </section>
 
   <section class="linha l-2">
-    <div class="bloco"><h2>Custo total com pessoal</h2><p class="ajuda">Folha + encargos + benefícios, R$ por mês, últimos 12 meses</p><div class="graf" id="g-custo"></div></div>
+    <div class="bloco"><h2>Rotatividade nos últimos 12 meses</h2><p class="ajuda">% ao mês · linha tracejada = meta</p><div class="graf" id="g-rot"></div></div>
+    <div class="bloco"><h2>Pontos de atenção</h2><p class="ajuda">Gerados pelas metas. Férias entram com até 60 dias de prazo: o aviso exige 30 dias e o descanso pode levar outros 30. Horas extras entram quando ficam um quarto ou mais acima da média dos 6 meses anteriores, com pelo menos 50 h a mais.</p><ul class="alertas" id="alertas"></ul></div>
+  </section>
+
+  <section class="linha l-2">
+    <div class="bloco"><h2>Custo total com pessoal</h2><p class="ajuda">Folha + encargos + benefícios + horas extras, R$ por mês, últimos 12 meses</p><div class="graf" id="g-custo"></div></div>
     <div class="bloco"><h2>Composição do custo no mês</h2><p class="ajuda" id="custo-total-mes"></p><div class="graf" id="g-comp"></div></div>
   </section>
 
   <section class="linha l-3">
-    <div class="bloco"><h2>Horas extras por área</h2><p class="ajuda">% das horas planejadas no mês · rótulo = custo</p><div class="graf" id="g-he"></div></div>
+    <div class="bloco"><h2>Horas extras por área</h2><p class="ajuda">Horas e custo no mês · vermelho = um quarto ou mais acima da média dos 6 meses anteriores, com pelo menos 50 h a mais</p><div class="graf" id="g-he"></div></div>
     <div class="bloco"><h2>Admissões × desligamentos</h2><p class="ajuda">Pessoas por mês, últimos 12 meses</p><div class="graf" id="g-mov"></div></div>
-    <div class="bloco"><h2>Absenteísmo por área</h2><p class="ajuda">% das horas planejadas perdidas com ausências</p><div class="graf" id="g-abs"></div></div>
+    <div class="bloco"><h2>Taxa de absenteísmo por área</h2><p class="ajuda">% das horas previstas perdidas com ausências</p><div class="graf" id="g-abs"></div></div>
   </section>
 
   <section class="bloco">
-    <h2>Resumo por área</h2><p class="ajuda">Clique no título de uma coluna para ordenar · vermelho = fora da meta</p>
+    <h2>Resumo por área</h2><p class="ajuda">Clique no título de uma coluna para ordenar · vermelho = fora da meta ou, nas horas extras, alta relevante · custo das horas extras com adicional de 50%, sem DSR (descanso semanal remunerado), encargos e reflexos</p>
     <div class="rolagem"><table id="tabela"></table></div>
   </section>
 

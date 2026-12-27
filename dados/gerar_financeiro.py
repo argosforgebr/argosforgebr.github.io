@@ -104,8 +104,10 @@ def gerar():
         if dia.day == 10:
             titulo("pagar", "Fornecedor F-01", "Aluguel do escritório", dia, ult["real"]["Ocupação (aluguel e energia)"] * 0.7)
         if dia.day == 20:
-            titulo("pagar", "Governo (INSS e IR retido)", "Encargos sobre a folha", dia, folha_mes * 0.28)
-            titulo("pagar", "Governo (impostos)", "Impostos sobre vendas", dia, ult["real"]["Deduções (impostos sobre vendas)"])
+            # imposto que cairia no fim de semana é pago no dia útil anterior
+            venc = dia - timedelta(days=max(0, dia.weekday() - 4))
+            titulo("pagar", "Governo (INSS e IR retido)", "Encargos sobre a folha", venc, folha_mes * 0.28)
+            titulo("pagar", "Governo (impostos)", "Impostos sobre vendas", venc, ult["real"]["Deduções (impostos sobre vendas)"])
         if dia == date(2026, 12, 18):
             titulo("pagar", "Colaboradores", "13º salário (2ª parcela)", dia, folha_mes * 0.5)   # história 4
         dia += timedelta(days=1)
